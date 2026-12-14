@@ -2,34 +2,34 @@
  {
   "createdAt": "2026-06-06T21:47:43Z",
   "description": "AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.",
-  "forksCount": 364,
+  "forksCount": 382,
   "fullName": "ScrapeCreators/social-media-research-skills",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 8982,
-  "updatedAt": "2026-12-07T13:24:14Z",
+  "stargazersCount": 9476,
+  "updatedAt": "2026-12-14T19:13:35Z",
   "url": "https://github.com/ScrapeCreators/social-media-research-skills"
  },
  {
   "createdAt": "2026-03-06T18:09:35Z",
   "description": "AI agent skills for startup validation, competitive intelligence, and planning",
-  "forksCount": 170,
+  "forksCount": 171,
   "fullName": "ferdinandobons/startup-skill",
   "isArchived": false,
   "language": "",
-  "stargazersCount": 1347,
-  "updatedAt": "2026-12-06T04:39:17Z",
+  "stargazersCount": 1360,
+  "updatedAt": "2026-12-14T01:19:30Z",
   "url": "https://github.com/ferdinandobons/startup-skill"
  },
  {
   "createdAt": "2026-08-27T09:42:45Z",
   "description": "Autonomous LLM Trading Asterism \u2014 a research-only multi-agent trading platform with evidence-first research, an auditable console, Shadow simulation and explicitly authorized broker execution.",
-  "forksCount": 128,
+  "forksCount": 126,
   "fullName": "kyky2347/ALTA",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 1079,
-  "updatedAt": "2026-12-06T11:11:05Z",
+  "stargazersCount": 1078,
+  "updatedAt": "2026-12-11T15:22:59Z",
   "url": "https://github.com/kyky2347/ALTA"
  },
  {
@@ -39,8 +39,8 @@
   "fullName": "mnemox-ai/idea-reality-mcp",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 837,
-  "updatedAt": "2026-12-05T11:55:25Z",
+  "stargazersCount": 839,
+  "updatedAt": "2026-12-09T14:53:11Z",
   "url": "https://github.com/mnemox-ai/idea-reality-mcp"
  },
  {
@@ -50,32 +50,32 @@
   "fullName": "hoolulu/deep-research",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 623,
-  "updatedAt": "2026-12-07T06:35:39Z",
+  "stargazersCount": 626,
+  "updatedAt": "2026-12-10T09:26:41Z",
   "url": "https://github.com/hoolulu/deep-research",
   "descriptionTranslated": true
  },
  {
-  "createdAt": "2024-01-02T22:18:47Z",
-  "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
-  "forksCount": 94,
-  "fullName": "expectedparrot/edsl",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 524,
-  "updatedAt": "2026-12-02T15:36:52Z",
-  "url": "https://github.com/expectedparrot/edsl"
- },
- {
   "createdAt": "2026-11-04T20:44:33Z",
   "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
-  "forksCount": 70,
+  "forksCount": 84,
   "fullName": "TubeLabHQ/youtube-research-skills",
   "isArchived": false,
   "language": "JavaScript",
-  "stargazersCount": 475,
-  "updatedAt": "2026-12-07T10:32:39Z",
+  "stargazersCount": 574,
+  "updatedAt": "2026-12-14T13:33:29Z",
   "url": "https://github.com/TubeLabHQ/youtube-research-skills"
+ },
+ {
+  "createdAt": "2024-01-02T22:18:47Z",
+  "description": "Design, conduct and analyze results of AI-powered surveys and experiments. Simulate social science and market research with large numbers of AI agents and LLMs.",
+  "forksCount": 96,
+  "fullName": "expectedparrot/edsl",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 525,
+  "updatedAt": "2026-12-12T06:55:43Z",
+  "url": "https://github.com/expectedparrot/edsl"
  },
  {
   "createdAt": "2025-08-28T21:03:21Z",
@@ -95,31 +95,31 @@
   "fullName": "hexiaofeier/hehe-industry-research-skill-pack",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 338,
-  "updatedAt": "2026-12-07T09:58:40Z",
+  "stargazersCount": 342,
+  "updatedAt": "2026-12-14T08:53:56Z",
   "url": "https://github.com/hexiaofeier/hehe-industry-research-skill-pack",
   "descriptionTranslated": true
  },
  {
   "createdAt": "2026-04-14T06:50:28Z",
   "description": "Agent-native investment research workspace for evidence-tracked, refreshable investment theses across equities, earnings, macro, and portfolio review.",
-  "forksCount": 45,
+  "forksCount": 44,
   "fullName": "byteseek/Mira",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 287,
-  "updatedAt": "2026-12-03T20:10:23Z",
+  "stargazersCount": 289,
+  "updatedAt": "2026-12-14T02:59:13Z",
   "url": "https://github.com/byteseek/Mira"
  },
  {
   "createdAt": "2025-08-12T06:04:34Z",
   "description": "Turn Reddit's chaos into structured insights with full citations. MCP server for competitive analysis, customer discovery, and market research. Zero-setup hosted solution with semantic search across 20,000+ subreddits.",
-  "forksCount": 31,
+  "forksCount": 32,
   "fullName": "dialog-tools/reddit-research-mcp",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 275,
-  "updatedAt": "2026-12-07T11:11:07Z",
+  "stargazersCount": 286,
+  "updatedAt": "2026-12-13T13:00:48Z",
   "url": "https://github.com/dialog-tools/reddit-research-mcp"
  },
  {
@@ -137,12 +137,23 @@
   "createdAt": "2026-03-14T01:14:49Z",
   "description": "Claude Code skill: 5 AI agents analyze crypto, stocks, forex & commodities in parallel, adapt to your risk profile, and render an interactive bilingual (EN/ES) dashboard. Hybrid keyless market data. Educational market research, not financial advice.",
   "forksCount": 40,
-  "fullName": "Hainrixz/maia-skill",
+  "fullName": "soyenriquerocha/maia-skill",
   "isArchived": false,
   "language": "TypeScript",
-  "stargazersCount": 160,
-  "updatedAt": "2026-12-01T10:10:50Z",
-  "url": "https://github.com/Hainrixz/maia-skill"
+  "stargazersCount": 161,
+  "updatedAt": "2026-12-13T01:59:40Z",
+  "url": "https://github.com/soyenriquerocha/maia-skill"
+ },
+ {
+  "createdAt": "2026-01-06T02:58:54Z",
+  "description": "App Factory turns your ideas into real, working products. No coding experience required. Just describe what you want in plain English, and Claude builds it.",
+  "forksCount": 20,
+  "fullName": "0xAxiom/AppFactory",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 131,
+  "updatedAt": "2026-12-11T03:14:36Z",
+  "url": "https://github.com/0xAxiom/AppFactory"
  },
  {
   "createdAt": "2026-07-06T12:44:12Z",
@@ -173,8 +184,8 @@
   "fullName": "GoatGit/super-survey",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 91,
-  "updatedAt": "2026-12-02T23:47:00Z",
+  "stargazersCount": 92,
+  "updatedAt": "2026-12-10T02:20:25Z",
   "url": "https://github.com/GoatGit/super-survey"
  },
  {
@@ -184,8 +195,8 @@
   "fullName": "leadita/tech-stack-datasets",
   "isArchived": false,
   "language": "",
-  "stargazersCount": 91,
-  "updatedAt": "2026-12-07T08:02:07Z",
+  "stargazersCount": 92,
+  "updatedAt": "2026-12-10T18:05:58Z",
   "url": "https://github.com/leadita/tech-stack-datasets"
  },
  {
@@ -206,9 +217,21 @@
   "fullName": "AmitMY/grids",
   "isArchived": false,
   "language": "JavaScript",
-  "stargazersCount": 85,
-  "updatedAt": "2025-09-26T18:15:20Z",
+  "stargazersCount": 84,
+  "updatedAt": "2026-12-10T17:04:04Z",
   "url": "https://github.com/AmitMY/grids"
+ },
+ {
+  "createdAt": "2026-10-18T07:03:22Z",
+  "description": "Dedicated resource library for the Ipsos Cup, Zhengda Cup and market research competitions: 2,000+ topic bank (21 industries), 9 research Skills (topic selection, background analysis, plan design, questionnaire design, data analysis, charting, report writing, abstract writing and conclusions), scoring criteria and past winners, open-source toolchain and practical templates, helping teams take research from 0 to 1.",
+  "forksCount": 4,
+  "fullName": "Akun-python/market-survey-topic",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 76,
+  "updatedAt": "2026-12-14T02:50:11Z",
+  "url": "https://github.com/Akun-python/market-survey-topic",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-03-26T07:50:52Z",
@@ -222,26 +245,14 @@
   "url": "https://github.com/Ericyoung-183/alpha-insights"
  },
  {
-  "createdAt": "2026-10-18T07:03:22Z",
-  "description": "Dedicated resource library for the Ipsos Cup, Zhengda Cup and market research competitions: 2,000+ topic bank (21 industries), 9 research Skills (topic selection, background analysis, plan design, questionnaire design, data analysis, charting, report writing, abstract writing and conclusions), scoring criteria and past winners, open-source toolchain and practical templates, helping teams take research from 0 to 1.",
-  "forksCount": 3,
-  "fullName": "Akun-python/market-survey-topic",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 70,
-  "updatedAt": "2026-12-04T16:29:05Z",
-  "url": "https://github.com/Akun-python/market-survey-topic",
-  "descriptionTranslated": true
- },
- {
   "createdAt": "2026-09-20T20:39:19Z",
   "description": "614 app ideas taken from real Reddit requests, where someone asked for software that does not exist yet. Grouped by category, every one linking to the original thread. SaaS, micro SaaS, AI and mobile app ideas. MIT licensed, updated monthly.",
-  "forksCount": 3,
+  "forksCount": 4,
   "fullName": "theomarsoliman/app-ideas-from-reddit",
   "isArchived": false,
   "language": "",
-  "stargazersCount": 70,
-  "updatedAt": "2026-12-06T14:31:39Z",
+  "stargazersCount": 74,
+  "updatedAt": "2026-12-12T23:50:58Z",
   "url": "https://github.com/theomarsoliman/app-ideas-from-reddit"
  },
  {
@@ -251,21 +262,10 @@
   "fullName": "norahe0304-art/30x-mckinsey-research-deck",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 63,
-  "updatedAt": "2026-12-05T01:27:57Z",
+  "stargazersCount": 64,
+  "updatedAt": "2026-12-14T11:19:14Z",
   "url": "https://github.com/norahe0304-art/30x-mckinsey-research-deck",
   "descriptionTranslated": true
- },
- {
-  "createdAt": "2026-07-02T18:28:03Z",
-  "description": "A market-driven Product Manager copilot (Agent Skills + Claude Code plugin) based on the Pragmatic Framework \u2014 guides PMs from idea to launch and produces a client-ready artifact (Markdown or .docx) at every stage.",
-  "forksCount": 7,
-  "fullName": "julianoczkowski/product-manager",
-  "isArchived": false,
-  "language": "",
-  "stargazersCount": 58,
-  "updatedAt": "2026-12-07T10:52:56Z",
-  "url": "https://github.com/julianoczkowski/product-manager"
  },
  {
   "createdAt": "2026-05-20T06:18:32Z",
@@ -274,21 +274,10 @@
   "fullName": "wanshuiyin/ARIS-Anything",
   "isArchived": false,
   "language": "Markdown",
-  "stargazersCount": 58,
-  "updatedAt": "2026-11-07T19:23:31Z",
+  "stargazersCount": 60,
+  "updatedAt": "2026-12-12T14:38:10Z",
   "url": "https://github.com/wanshuiyin/ARIS-Anything",
   "descriptionTranslated": true
- },
- {
-  "createdAt": "2026-04-07T10:22:15Z",
-  "description": "Evaluate your startup idea from 1 to 5",
-  "forksCount": 1,
-  "fullName": "eph5xx/tweakidea",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 57,
-  "updatedAt": "2026-11-06T17:11:54Z",
-  "url": "https://github.com/eph5xx/tweakidea"
  },
  {
   "createdAt": "2024-07-29T07:54:13Z",
@@ -297,20 +286,31 @@
   "fullName": "endatix/endatix",
   "isArchived": false,
   "language": "C#",
-  "stargazersCount": 56,
-  "updatedAt": "2026-12-01T22:15:18Z",
+  "stargazersCount": 59,
+  "updatedAt": "2026-12-13T14:31:32Z",
   "url": "https://github.com/endatix/endatix"
  },
  {
-  "createdAt": "2026-05-30T19:20:19Z",
-  "description": "A curated, monthly-updated list of real startup ideas worth building, surfaced from public pain signals across operator markets. Pick a problem, validate it with 1mil.app.",
-  "forksCount": 0,
-  "fullName": "fayerman-source/startup-ideas",
+  "createdAt": "2026-07-02T18:28:03Z",
+  "description": "A market-driven Product Manager copilot (Agent Skills + Claude Code plugin) based on the Pragmatic Framework \u2014 guides PMs from idea to launch and produces a client-ready artifact (Markdown or .docx) at every stage.",
+  "forksCount": 7,
+  "fullName": "julianoczkowski/product-manager",
   "isArchived": false,
-  "language": "HTML",
-  "stargazersCount": 51,
-  "updatedAt": "2026-11-29T22:38:30Z",
-  "url": "https://github.com/fayerman-source/startup-ideas"
+  "language": "",
+  "stargazersCount": 59,
+  "updatedAt": "2026-12-13T17:21:17Z",
+  "url": "https://github.com/julianoczkowski/product-manager"
+ },
+ {
+  "createdAt": "2026-04-07T10:22:15Z",
+  "description": "Agent skill for Claude Code, Codex & Cursor that evaluates startup ideas across 14 weighted dimensions with cited web research",
+  "forksCount": 1,
+  "fullName": "eph5xx/tweakidea",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 58,
+  "updatedAt": "2026-12-10T21:57:56Z",
+  "url": "https://github.com/eph5xx/tweakidea"
  },
  {
   "createdAt": "2026-02-28T10:06:02Z",
@@ -319,9 +319,31 @@
   "fullName": "abinauv/business-consulting",
   "isArchived": false,
   "language": "",
-  "stargazersCount": 49,
-  "updatedAt": "2026-12-07T09:46:37Z",
+  "stargazersCount": 52,
+  "updatedAt": "2026-12-11T23:25:58Z",
   "url": "https://github.com/abinauv/business-consulting"
+ },
+ {
+  "createdAt": "2026-08-06T08:55:52Z",
+  "description": "Open-source AI Agent Skill for evidence-backed social trend research, social listening, competitor-user research, content opportunities, and product-demand validation.",
+  "forksCount": 7,
+  "fullName": "datou202307-design/trend-opportunity-radar",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 50,
+  "updatedAt": "2026-12-11T04:05:36Z",
+  "url": "https://github.com/datou202307-design/trend-opportunity-radar"
+ },
+ {
+  "createdAt": "2026-05-30T19:20:19Z",
+  "description": "A curated, monthly-updated list of real startup ideas worth building, surfaced from public pain signals across operator markets. Pick a problem, validate it with 1mil.app.",
+  "forksCount": 1,
+  "fullName": "fayerman-source/startup-ideas",
+  "isArchived": false,
+  "language": "HTML",
+  "stargazersCount": 50,
+  "updatedAt": "2026-12-09T21:23:27Z",
+  "url": "https://github.com/fayerman-source/startup-ideas"
  },
  {
   "createdAt": "2026-05-09T16:02:31Z",
@@ -331,20 +353,9 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 44,
-  "updatedAt": "2026-11-28T05:34:03Z",
+  "updatedAt": "2026-12-12T05:52:06Z",
   "url": "https://github.com/xxyshawn-creator/yuge-overseas-sales-research",
   "descriptionTranslated": true
- },
- {
-  "createdAt": "2026-08-06T08:55:52Z",
-  "description": "Open-source AI Agent Skill for evidence-backed social trend research, social listening, competitor-user research, content opportunities, and product-demand validation.",
-  "forksCount": 7,
-  "fullName": "datou202307-design/trend-opportunity-radar",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 40,
-  "updatedAt": "2026-12-07T12:00:22Z",
-  "url": "https://github.com/datou202307-design/trend-opportunity-radar"
  },
  {
   "createdAt": "2026-07-14T05:39:30Z",
@@ -364,8 +375,8 @@
   "fullName": "geekjourneyx/industry-research",
   "isArchived": false,
   "language": "Go",
-  "stargazersCount": 36,
-  "updatedAt": "2026-12-03T09:02:44Z",
+  "stargazersCount": 38,
+  "updatedAt": "2026-12-10T11:56:25Z",
   "url": "https://github.com/geekjourneyx/industry-research",
   "descriptionTranslated": true
  },
@@ -376,20 +387,20 @@
   "fullName": "gelatoni-xh/telegram-opportunity-atlas",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 34,
-  "updatedAt": "2026-12-07T05:49:59Z",
+  "stargazersCount": 35,
+  "updatedAt": "2026-12-08T08:24:21Z",
   "url": "https://github.com/gelatoni-xh/telegram-opportunity-atlas"
  },
  {
-  "createdAt": "2026-05-09T14:55:27Z",
-  "description": "AI-assisted XAUUSD daily research workflow with Research Skill, Agent Harness, LangGraph, Tool Calling, and free public data sources.",
-  "forksCount": 5,
-  "fullName": "michael-chow-arch/goldfxgraph",
+  "createdAt": "2026-08-24T12:15:16Z",
+  "description": "Mine GitHub issues for pain points \u2014 LLM semantic analysis, severity scoring, topic clustering & one-click market-research reports.",
+  "forksCount": 0,
+  "fullName": "Mocas-12/gh-pain-intel",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 33,
-  "updatedAt": "2026-12-05T16:24:04Z",
-  "url": "https://github.com/michael-chow-arch/goldfxgraph"
+  "stargazersCount": 34,
+  "updatedAt": "2026-12-13T09:24:12Z",
+  "url": "https://github.com/Mocas-12/gh-pain-intel"
  },
  {
   "createdAt": "2026-07-22T08:01:46Z",
@@ -414,15 +425,15 @@
   "url": "https://github.com/bigideas-db/awesome-business-ideas"
  },
  {
-  "createdAt": "2026-08-24T12:15:16Z",
-  "description": "Mine GitHub issues for pain points \u2014 LLM semantic analysis, severity scoring, topic clustering & one-click market-research reports.",
-  "forksCount": 0,
-  "fullName": "Mocas-12/gh-pain-intel",
+  "createdAt": "2026-05-09T14:55:27Z",
+  "description": "AI-assisted XAUUSD daily research workflow with Research Skill, Agent Harness, LangGraph, Tool Calling, and free public data sources.",
+  "forksCount": 5,
+  "fullName": "michael-chow-arch/goldfxgraph",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 32,
-  "updatedAt": "2026-11-28T06:34:44Z",
-  "url": "https://github.com/Mocas-12/gh-pain-intel"
+  "updatedAt": "2026-12-09T11:57:37Z",
+  "url": "https://github.com/michael-chow-arch/goldfxgraph"
  },
  {
   "createdAt": "2026-08-31T23:57:02Z",
@@ -436,14 +447,25 @@
   "url": "https://github.com/skyf0xx/gambit"
  },
  {
+  "createdAt": "2026-04-22T20:05:56Z",
+  "description": "Ultimate Claude Skill for Product Discovery. 18 tasks across 6 blocks: Market Analysis, Customers (JTBD/CJM), Strategy (Lean Canvas/OST/SWOT), Validation (rapid testing/PMF), Main Scenario, Artifacts (one-pager, financial plan, pitch deck, interview guide). 3 modes: Light / Full / Geographic Expansion. Run on latest Claude Opus.",
+  "forksCount": 3,
+  "fullName": "ipavelm/ultimate-product-discovery-skill",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 31,
+  "updatedAt": "2026-12-13T17:17:10Z",
+  "url": "https://github.com/ipavelm/ultimate-product-discovery-skill"
+ },
+ {
   "createdAt": "2026-03-21T23:08:09Z",
   "description": "Open-source platform that monitors 25+ AI/tech data sources, processes signals through LLM-powered agents, and surfaces actionable market intelligence",
   "forksCount": 7,
   "fullName": "akshayturtle/ai-community-intelligence",
   "isArchived": false,
   "language": "Python",
-  "stargazersCount": 31,
-  "updatedAt": "2026-10-21T08:42:42Z",
+  "stargazersCount": 30,
+  "updatedAt": "2026-12-09T23:36:03Z",
   "url": "https://github.com/akshayturtle/ai-community-intelligence"
  },
  {
@@ -458,9 +480,20 @@
   "url": "https://github.com/Egor01KKK/threads-content-research-agent"
  },
  {
+  "createdAt": "2026-10-17T08:17:32Z",
+  "description": "Open-source marketing simulation for AI agents. Test ads, pricing, emails and pitches with synthetic buyers; inspect objections and plan real customer experiments. Self-hosted, MCP-ready, AGPL-3.0.",
+  "forksCount": 36,
+  "fullName": "DarkWorldCoder/market-mirror",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 29,
+  "updatedAt": "2026-12-13T23:29:19Z",
+  "url": "https://github.com/DarkWorldCoder/market-mirror"
+ },
+ {
   "createdAt": "2026-02-03T09:00:19Z",
   "description": "A wallet for agents. Make payments via x402, use stablecoins, swap assets, earn yield with defi and buy tokenized stocks across the most popular chains. ",
-  "forksCount": 7,
+  "forksCount": 6,
   "fullName": "lopushok9/Agent-Layer",
   "isArchived": false,
   "language": "Python",
@@ -480,37 +513,15 @@
   "url": "https://github.com/aowang-ai/seris"
  },
  {
-  "createdAt": "2026-04-22T20:05:56Z",
-  "description": "Ultimate Claude Skill for Product Discovery. 18 tasks across 6 blocks: Market Analysis, Customers (JTBD/CJM), Strategy (Lean Canvas/OST/SWOT), Validation (rapid testing/PMF), Main Scenario, Artifacts (one-pager, financial plan, pitch deck, interview guide). 3 modes: Light / Full / Geographic Expansion. Run on latest Claude Opus.",
-  "forksCount": 3,
-  "fullName": "ipavelm/ultimate-product-discovery-skill",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 28,
-  "updatedAt": "2026-12-07T10:08:53Z",
-  "url": "https://github.com/ipavelm/ultimate-product-discovery-skill"
- },
- {
   "createdAt": "2026-05-11T09:03:18Z",
   "description": "\ud83d\udcb0 AIFi (AI Finance) is an agent-first workspace for compounding investment research and insight.",
-  "forksCount": 3,
+  "forksCount": 4,
   "fullName": "iFurySt/aifi",
   "isArchived": false,
   "language": "TypeScript",
-  "stargazersCount": 27,
-  "updatedAt": "2026-12-02T09:32:19Z",
+  "stargazersCount": 28,
+  "updatedAt": "2026-12-09T20:21:38Z",
   "url": "https://github.com/iFurySt/aifi"
- },
- {
-  "createdAt": "2026-07-07T23:08:23Z",
-  "description": "Google News + Google Trends MCP server for keyword, market, SEO, and content research. Free OSS.",
-  "forksCount": 0,
-  "fullName": "AKzar1el/mcp-trendpulse",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 26,
-  "updatedAt": "2026-12-06T13:10:04Z",
-  "url": "https://github.com/AKzar1el/mcp-trendpulse"
  },
  {
   "createdAt": "2026-06-25T05:56:49Z",
@@ -546,6 +557,17 @@
   "url": "https://github.com/rhofkens/business-idea-multi-agent"
  },
  {
+  "createdAt": "2026-07-07T23:08:23Z",
+  "description": "Google News + Google Trends MCP server for keyword, market, SEO, and content research. Free OSS.",
+  "forksCount": 0,
+  "fullName": "AKzar1el/mcp-trendpulse",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 24,
+  "updatedAt": "2026-12-12T06:02:26Z",
+  "url": "https://github.com/AKzar1el/mcp-trendpulse"
+ },
+ {
   "createdAt": "2026-06-16T09:25:22Z",
   "description": "Foreign Trade HOT Skill: a Chinese-language intelligence tool for cross-border e-commerce and export businesses that turns scattered trade information into actionable business briefings. Supports 9 report types including daily reports, platform policy, HS codes, tariff lookups and risk alerts.",
   "forksCount": 4,
@@ -558,15 +580,15 @@
   "descriptionTranslated": true
  },
  {
-  "createdAt": "2026-10-17T08:17:32Z",
-  "description": "Open-source marketing simulation for AI agents. Test ads, pricing, emails and pitches with synthetic buyers; inspect objections and plan real customer experiments. Self-hosted, MCP-ready, AGPL-3.0.",
-  "forksCount": 31,
-  "fullName": "DarkWorldCoder/market-mirror",
+  "createdAt": "2024-04-16T19:10:00Z",
+  "description": "Scrape public Trustpilot company reviews into Python dicts, CSV or JSON (Python library + CLI).",
+  "forksCount": 10,
+  "fullName": "irfanalidv/trustpilot_scraper",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 24,
-  "updatedAt": "2026-12-06T12:01:49Z",
-  "url": "https://github.com/DarkWorldCoder/market-mirror"
+  "updatedAt": "2026-12-09T18:10:26Z",
+  "url": "https://github.com/irfanalidv/trustpilot_scraper"
  },
  {
   "createdAt": "2026-01-22T18:57:28Z",
@@ -580,17 +602,6 @@
   "url": "https://github.com/zircote-plugins/sigint"
  },
  {
-  "createdAt": "2024-04-16T19:10:00Z",
-  "description": "Scrape public Trustpilot company reviews into Python dicts, CSV or JSON (Python library + CLI).",
-  "forksCount": 11,
-  "fullName": "irfanalidv/trustpilot_scraper",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 23,
-  "updatedAt": "2026-11-12T12:43:25Z",
-  "url": "https://github.com/irfanalidv/trustpilot_scraper"
- },
- {
   "createdAt": "2026-06-03T09:03:55Z",
   "description": "A business marketing strategy decision brain with 8 years of hands-on experience, for 6 kinds of decision-makers: brand consultants, business owners, CMOs, product managers, operators and CEOs. When a marketing question comes in, it routes to the best decision framework, runs a 5-stage closed loop and produces a structured, actionable, data-driven marketing plan.",
   "forksCount": 0,
@@ -601,6 +612,17 @@
   "updatedAt": "2026-11-30T12:29:36Z",
   "url": "https://github.com/Huangxxuan/strategic-marketing-director",
   "descriptionTranslated": true
+ },
+ {
+  "createdAt": "2026-06-03T11:59:59Z",
+  "description": "Free Claude skill that x-rays any competitor into their ICP, funnel & monetization \u2014 sourced, evidence-tiered, with a designed PDF report. A lead magnet by Mahan AI.",
+  "forksCount": 7,
+  "fullName": "Mahanaicoach/competitor-x-ray",
+  "isArchived": false,
+  "language": "Shell",
+  "stargazersCount": 22,
+  "updatedAt": "2026-12-14T15:02:34Z",
+  "url": "https://github.com/Mahanaicoach/competitor-x-ray"
  },
  {
   "createdAt": "2026-04-04T20:07:56Z",
@@ -621,7 +643,7 @@
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 21,
-  "updatedAt": "2026-12-06T09:50:58Z",
+  "updatedAt": "2026-12-13T06:44:41Z",
   "url": "https://github.com/AdvancingTitans/pain-miner"
  },
  {
@@ -647,25 +669,14 @@
   "url": "https://github.com/ahmedyehya92/saas-platform-teardown-kit"
  },
  {
-  "createdAt": "2026-06-03T11:59:59Z",
-  "description": "Free Claude skill that x-rays any competitor into their ICP, funnel & monetization \u2014 sourced, evidence-tiered, with a designed PDF report. A lead magnet by Mahan AI.",
-  "forksCount": 7,
-  "fullName": "Mahanaicoach/competitor-x-ray",
-  "isArchived": false,
-  "language": "Shell",
-  "stargazersCount": 19,
-  "updatedAt": "2026-11-29T13:12:08Z",
-  "url": "https://github.com/Mahanaicoach/competitor-x-ray"
- },
- {
   "createdAt": "2026-06-09T10:32:38Z",
   "description": "Free, open-source, self-hosted Etsy product research tool. A free alternative to EverBee and eRank: estimate sales, find profitable niches, all from the official Etsy API.",
   "forksCount": 3,
   "fullName": "brainbytes-dev/etsy-oracle",
   "isArchived": false,
   "language": "TypeScript",
-  "stargazersCount": 18,
-  "updatedAt": "2026-12-07T03:41:41Z",
+  "stargazersCount": 19,
+  "updatedAt": "2026-12-07T16:18:56Z",
   "url": "https://github.com/brainbytes-dev/etsy-oracle"
  },
  {
@@ -691,6 +702,17 @@
   "url": "https://github.com/AnanyaP-WDW/AdTestPro"
  },
  {
+  "createdAt": "2026-11-21T18:12:47Z",
+  "description": "Agent Skill for Claude Code, Codex, Cursor and Antigravity: simulate consumer surveys with LLM personas and score purchase intent with Semantic Similarity Rating (SSR, arXiv 2510.08338).",
+  "forksCount": 8,
+  "fullName": "AryamanSi17/synthetic-consumer-research",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 16,
+  "updatedAt": "2026-12-12T07:21:10Z",
+  "url": "https://github.com/AryamanSi17/synthetic-consumer-research"
+ },
+ {
   "createdAt": "2026-09-06T19:04:52Z",
   "description": "Most AI will tell you your startup idea is brilliant. This   one researches it properly and scores it out of 100. The   two ideas I have put through it came back 43 and 28",
   "forksCount": 1,
@@ -700,6 +722,18 @@
   "stargazersCount": 16,
   "updatedAt": "2026-11-29T15:21:04Z",
   "url": "https://github.com/Latifox/find-me-saas"
+ },
+ {
+  "createdAt": "2026-07-03T02:30:58Z",
+  "description": "Chinese-language Codex Skill: generates structured competitor research and opportunity assessment reports",
+  "forksCount": 0,
+  "fullName": "LunaGeller/competitor-analysis-skill",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 16,
+  "updatedAt": "2026-12-10T08:29:45Z",
+  "url": "https://github.com/LunaGeller/competitor-analysis-skill",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2017-05-20T15:48:16Z",
@@ -744,29 +778,6 @@
   "stargazersCount": 15,
   "updatedAt": "2026-12-01T17:40:08Z",
   "url": "https://github.com/LuCheremisina/marketing-skills"
- },
- {
-  "createdAt": "2026-07-03T02:30:58Z",
-  "description": "Chinese-language Codex Skill: generates structured competitor research and opportunity assessment reports",
-  "forksCount": 0,
-  "fullName": "LunaGeller/competitor-analysis-skill",
-  "isArchived": false,
-  "language": "",
-  "stargazersCount": 15,
-  "updatedAt": "2026-09-30T03:29:14Z",
-  "url": "https://github.com/LunaGeller/competitor-analysis-skill",
-  "descriptionTranslated": true
- },
- {
-  "createdAt": "2026-11-21T18:12:47Z",
-  "description": "Agent Skill for Claude Code, Codex, Cursor and Antigravity: simulate consumer surveys with LLM personas and score purchase intent with Semantic Similarity Rating (SSR, arXiv 2510.08338).",
-  "forksCount": 5,
-  "fullName": "AryamanSi17/synthetic-consumer-research",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 14,
-  "updatedAt": "2026-12-05T11:15:53Z",
-  "url": "https://github.com/AryamanSi17/synthetic-consumer-research"
  },
  {
   "createdAt": "2026-06-15T01:32:47Z",
@@ -824,6 +835,29 @@
   "url": "https://github.com/0xMassi/redditlens"
  },
  {
+  "createdAt": "2026-01-05T07:59:50Z",
+  "description": "CES 2026 comprehensive exhibitor information including company details, booth locations, product categories, and funding information.",
+  "forksCount": 0,
+  "fullName": "aezizhu/CES-2026-Exhibitor-Database",
+  "isArchived": false,
+  "language": "Rust",
+  "stargazersCount": 12,
+  "updatedAt": "2026-12-14T04:24:20Z",
+  "url": "https://github.com/aezizhu/CES-2026-Exhibitor-Database"
+ },
+ {
+  "createdAt": "2026-10-09T07:13:03Z",
+  "description": "Xianyu keyword popularity tracker: collects daily data on listed items, calculates supply-demand ratio, growth in 'wants', price bands and competition, and produces a ranking of hot-selling keywords (tested against the October 2026 protocol, lightweight pure Python)",
+  "forksCount": 2,
+  "fullName": "cumin777/xianyu-hotword-scout",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 12,
+  "updatedAt": "2026-12-14T02:25:27Z",
+  "url": "https://github.com/cumin777/xianyu-hotword-scout",
+  "descriptionTranslated": true
+ },
+ {
   "createdAt": "2026-05-26T10:49:21Z",
   "description": "Open-source CLI for business model research. Collects public evidence, runs analyst agents, and marks report claims as verified, inferred, or missing.",
   "forksCount": 2,
@@ -833,17 +867,6 @@
   "stargazersCount": 12,
   "updatedAt": "2026-10-20T18:02:16Z",
   "url": "https://github.com/wanikua/OpenBusiness"
- },
- {
-  "createdAt": "2026-01-05T07:59:50Z",
-  "description": "CES 2026 comprehensive exhibitor information including company details, booth locations, product categories, and funding information.",
-  "forksCount": 0,
-  "fullName": "aezizhu/CES-2026-Exhibitor-Database",
-  "isArchived": false,
-  "language": "Rust",
-  "stargazersCount": 11,
-  "updatedAt": "2026-09-15T07:16:32Z",
-  "url": "https://github.com/aezizhu/CES-2026-Exhibitor-Database"
  },
  {
   "createdAt": "2026-06-30T23:57:54Z",
@@ -857,16 +880,15 @@
   "url": "https://github.com/assafkip/competitive-analysis"
  },
  {
-  "createdAt": "2026-10-09T07:13:03Z",
-  "description": "Xianyu keyword popularity tracker: collects daily data on listed items, calculates supply-demand ratio, growth in 'wants', price bands and competition, and produces a ranking of hot-selling keywords (tested against the October 2026 protocol, lightweight pure Python)",
-  "forksCount": 2,
-  "fullName": "cumin777/xianyu-hotword-scout",
+  "createdAt": "2026-11-04T09:30:53Z",
+  "description": "RESEARCH \u00b7 MARKET \u2014 Know what is proven about a market before you build an offer for it. 12 Claude Code skills: awareness and payers, competitors, ad capture and transcripts, verified verbatims, teardowns, blind spots.",
+  "forksCount": 0,
+  "fullName": "gquthier/indepth-deepsearch",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 11,
-  "updatedAt": "2026-12-02T19:08:59Z",
-  "url": "https://github.com/cumin777/xianyu-hotword-scout",
-  "descriptionTranslated": true
+  "updatedAt": "2026-12-11T18:05:04Z",
+  "url": "https://github.com/gquthier/indepth-deepsearch"
  },
  {
   "createdAt": "2026-08-02T06:52:28Z",
@@ -997,7 +1019,7 @@
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 9,
-  "updatedAt": "2026-11-26T13:39:14Z",
+  "updatedAt": "2026-12-14T02:25:39Z",
   "url": "https://github.com/duceman495/xianyu-radar",
   "descriptionTranslated": true
  },
@@ -1011,17 +1033,6 @@
   "stargazersCount": 9,
   "updatedAt": "2026-12-06T13:14:57Z",
   "url": "https://github.com/EYamanS/app-market-mcp"
- },
- {
-  "createdAt": "2026-11-04T09:30:53Z",
-  "description": "RESEARCH \u00b7 MARKET \u2014 Know what is proven about a market before you build an offer for it. 12 Claude Code skills: awareness and payers, competitors, ad capture and transcripts, verified verbatims, teardowns, blind spots.",
-  "forksCount": 0,
-  "fullName": "gquthier/indepth-deepsearch",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 9,
-  "updatedAt": "2026-11-30T12:11:48Z",
-  "url": "https://github.com/gquthier/indepth-deepsearch"
  },
  {
   "createdAt": "2017-05-14T13:02:26Z",
@@ -1168,6 +1179,28 @@
   "url": "https://github.com/Nicolabaldo/user-pain-research-skill"
  },
  {
+  "createdAt": "2026-05-08T13:59:52Z",
+  "description": "Python recipes for public Instagram competitor intelligence reports, Reels ranking, hashtag trends, creator mentions, and scheduled monitoring.",
+  "forksCount": 1,
+  "fullName": "prodkit-labs/instagram-competitor-intelligence",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 7,
+  "updatedAt": "2026-12-08T14:45:11Z",
+  "url": "https://github.com/prodkit-labs/instagram-competitor-intelligence"
+ },
+ {
+  "createdAt": "2026-05-27T02:45:13Z",
+  "description": "Production-grade, governed quantitative trading Agent Runtime powered by Autonomous Research Core (ARC): featuring MCTS search, red-blue adversarial game, attribution reflection, and automated paper-trading incubation.",
+  "forksCount": 0,
+  "fullName": "Shadowell/HyperTrade",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 7,
+  "updatedAt": "2026-12-14T11:10:01Z",
+  "url": "https://github.com/Shadowell/HyperTrade"
+ },
+ {
   "createdAt": "2026-03-08T00:44:39Z",
   "description": "Research-backed business strategy advisor using MBA frameworks \u2014 a Claude skill",
   "forksCount": 0,
@@ -1312,26 +1345,15 @@
   "descriptionTranslated": true
  },
  {
-  "createdAt": "2026-05-08T13:59:52Z",
-  "description": "Python recipes for public Instagram competitor intelligence reports, Reels ranking, hashtag trends, creator mentions, and scheduled monitoring.",
-  "forksCount": 1,
-  "fullName": "prodkit-labs/instagram-competitor-intelligence",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 6,
-  "updatedAt": "2026-11-30T06:12:23Z",
-  "url": "https://github.com/prodkit-labs/instagram-competitor-intelligence"
- },
- {
-  "createdAt": "2026-05-27T02:45:13Z",
-  "description": "Production-grade, governed quantitative trading Agent Runtime powered by Autonomous Research Core (ARC): featuring MCTS search, red-blue adversarial game, attribution reflection, and automated paper-trading incubation.",
+  "createdAt": "2026-03-22T20:00:34Z",
+  "description": "Validate ideas with AI personas + Reddit/HN/GitHub research. Optimize loop inspired by Karpathy's Autoresearch",
   "forksCount": 0,
-  "fullName": "Shadowell/HyperTrade",
+  "fullName": "yasintoy/crowdmind",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 6,
-  "updatedAt": "2026-12-01T04:10:13Z",
-  "url": "https://github.com/Shadowell/HyperTrade"
+  "updatedAt": "2026-12-14T18:08:32Z",
+  "url": "https://github.com/yasintoy/crowdmind"
  },
  {
   "createdAt": "2026-02-05T13:14:17Z",
@@ -1423,6 +1445,18 @@
   "url": "https://github.com/hoanghaoha/survy"
  },
  {
+  "createdAt": "2026-09-14T16:32:44Z",
+  "description": "\ud83d\udd0d AI-powered Xiaohongshu (RedNote) user pain point discovery & analysis. NLP + VLM multimodal analysis for product managers and entrepreneurs. Uses AI to automatically find real user pain points across huge numbers of Xiaohongshu notes and comments.",
+  "forksCount": 1,
+  "fullName": "mahingbun-dev/xhs-pain-miner",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 5,
+  "updatedAt": "2026-12-11T07:55:59Z",
+  "url": "https://github.com/mahingbun-dev/xhs-pain-miner",
+  "descriptionTranslated": true
+ },
+ {
   "createdAt": "2026-02-11T18:56:26Z",
   "description": "Competitive intelligence and market mapping for startup founders",
   "forksCount": 0,
@@ -1456,6 +1490,17 @@
   "url": "https://github.com/owensky-dev/industry-os-research-skill"
  },
  {
+  "createdAt": "2026-03-31T15:01:47Z",
+  "description": "An agent skill for evaluating startup ideas. Score seven dimensions, identify risks, and choose a concrete action for the next seven days.",
+  "forksCount": 2,
+  "fullName": "RiseMore-AI/startup-idea-validator",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 5,
+  "updatedAt": "2026-12-12T13:28:09Z",
+  "url": "https://github.com/RiseMore-AI/startup-idea-validator"
+ },
+ {
   "createdAt": "2026-07-23T18:38:01Z",
   "description": "Open Agent Skill for Codex, Claude Code, and GitHub Copilot that turns rough ideas into researched decisions and practical outputs.",
   "forksCount": 1,
@@ -1479,17 +1524,6 @@
   "descriptionTranslated": true
  },
  {
-  "createdAt": "2026-03-22T20:00:34Z",
-  "description": "Validate ideas with AI personas + Reddit/HN/GitHub research. Optimize loop inspired by Karpathy's Autoresearch",
-  "forksCount": 0,
-  "fullName": "yasintoy/crowdmind",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 5,
-  "updatedAt": "2026-08-20T20:40:48Z",
-  "url": "https://github.com/yasintoy/crowdmind"
- },
- {
   "createdAt": "2026-10-21T13:35:44Z",
   "description": "Codex industry research workflow: evidence tracking, staged reviews and cross-session handoff. An industry research skill with evidence tracking, staged reviews, and session handoffs.",
   "forksCount": 0,
@@ -1500,17 +1534,6 @@
   "updatedAt": "2026-10-25T08:39:21Z",
   "url": "https://github.com/Zhn-Rui/industry-research-skill",
   "descriptionTranslated": true
- },
- {
-  "createdAt": "2026-08-19T09:23:33Z",
-  "description": "56 free federal contracting research prompts, each labeled with the free MCP servers it uses.",
-  "forksCount": 0,
-  "fullName": "1102tools-dev/federal-contracting-prompts",
-  "isArchived": false,
-  "language": "HTML",
-  "stargazersCount": 4,
-  "updatedAt": "2026-11-30T18:15:52Z",
-  "url": "https://github.com/1102tools-dev/federal-contracting-prompts"
  },
  {
   "createdAt": "2026-10-13T18:23:36Z",
@@ -1725,27 +1748,16 @@
   "url": "https://github.com/KSwaviman/Conjoint-Analysis"
  },
  {
-  "createdAt": "2026-09-14T16:32:44Z",
-  "description": "\ud83d\udd0d AI-powered Xiaohongshu (RedNote) user pain point discovery & analysis. NLP + VLM multimodal analysis for product managers and entrepreneurs. Uses AI to automatically find real user pain points across huge numbers of Xiaohongshu notes and comments.",
-  "forksCount": 1,
-  "fullName": "mahingbun-dev/xhs-pain-miner",
+  "createdAt": "2026-07-23T01:38:05Z",
+  "description": "Private-traffic expert team \u00b7 Majia hands-on edition: in-store private-domain scenarios, execution methods and member data collaboration \u00b7 v1.5.0",
+  "forksCount": 0,
+  "fullName": "maojiebc/majia-siyu-team",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 4,
-  "updatedAt": "2026-10-26T10:27:23Z",
-  "url": "https://github.com/mahingbun-dev/xhs-pain-miner",
+  "updatedAt": "2026-12-08T01:58:14Z",
+  "url": "https://github.com/maojiebc/majia-siyu-team",
   "descriptionTranslated": true
- },
- {
-  "createdAt": "2026-07-30T11:59:40Z",
-  "description": "Docs for the Minds MCP server: run AI market research with synthetic customer panels from ChatGPT, Claude, and Cursor.",
-  "forksCount": 0,
-  "fullName": "minds-ai-co/minds-mcp",
-  "isArchived": false,
-  "language": "JavaScript",
-  "stargazersCount": 4,
-  "updatedAt": "2026-11-12T01:41:46Z",
-  "url": "https://github.com/minds-ai-co/minds-mcp"
  },
  {
   "createdAt": "2026-04-28T10:28:45Z",
@@ -1761,12 +1773,12 @@
  {
   "createdAt": "2026-10-17T06:58:42Z",
   "description": "An AI-powered D2C product launch validation platform that combines live market research, competitor benchmarking, deterministic unit economics, and readiness scoring to help businesses evaluate products before investing capital.",
-  "forksCount": 0,
+  "forksCount": 1,
   "fullName": "mohammedhuzef/d2c-vision",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 4,
-  "updatedAt": "2026-12-04T15:58:24Z",
+  "updatedAt": "2026-12-13T09:35:41Z",
   "url": "https://github.com/mohammedhuzef/d2c-vision"
  },
  {
@@ -1925,17 +1937,6 @@
   "url": "https://github.com/ZionHopkins/asset-factory-mcp"
  },
  {
-  "createdAt": "2026-07-06T15:27:40Z",
-  "description": "Curated AI-agent research, market analysis, product discovery, and Python CLI tools by AdvancingTitans.",
-  "forksCount": 0,
-  "fullName": "AdvancingTitans/awesome-ai-agent-research-tools",
-  "isArchived": false,
-  "language": "",
-  "stargazersCount": 3,
-  "updatedAt": "2026-12-06T10:21:48Z",
-  "url": "https://github.com/AdvancingTitans/awesome-ai-agent-research-tools"
- },
- {
   "createdAt": "2026-06-05T06:50:29Z",
   "description": "FounderSignal: market-intelligence platform that mines validated startup pain points from Reddit, Product Hunt, HN and more (Next.js 15).",
   "forksCount": 0,
@@ -1980,6 +1981,17 @@
   "url": "https://github.com/Big-Pi100/vibedollar-skill"
  },
  {
+  "createdAt": "2026-08-12T10:22:40Z",
+  "description": "Cross-agent AI skill for generating consulting-grade PowerPoint decks.",
+  "forksCount": 1,
+  "fullName": "BotTony329/consulting-deck-skill",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 3,
+  "updatedAt": "2026-12-13T02:27:42Z",
+  "url": "https://github.com/BotTony329/consulting-deck-skill"
+ },
+ {
   "createdAt": "2026-06-08T19:56:22Z",
   "description": "The freshest ingredients for AI company research \u2014 sourced, cited, kept",
   "forksCount": 0,
@@ -2002,6 +2014,17 @@
   "url": "https://github.com/camillaai/reddit-pain-point-research"
  },
  {
+  "createdAt": "2026-12-08T14:44:18Z",
+  "description": "Before you build it, see who already did. Searches GitHub, Hacker News, the App Store and npm/PyPI for your idea and scores how crowded it is. No keys, no invented numbers.",
+  "forksCount": 0,
+  "fullName": "CUTEKOREA/idea-reality-check",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 3,
+  "updatedAt": "2026-12-10T04:51:31Z",
+  "url": "https://github.com/CUTEKOREA/idea-reality-check"
+ },
+ {
   "createdAt": "2026-08-18T06:02:08Z",
   "description": "CrimeGrade Scraper - Analyze publicly available area-level safety and location signals for research",
   "forksCount": 0,
@@ -2011,6 +2034,17 @@
   "stargazersCount": 3,
   "updatedAt": "2026-11-05T20:24:15Z",
   "url": "https://github.com/data-scrape/crimegrade-scraper"
+ },
+ {
+  "createdAt": "2026-09-18T09:33:54Z",
+  "description": "Open-source GitHub trend research: track trending and emerging repositories, and run AI-powered keyword research across GitHub.",
+  "forksCount": 1,
+  "fullName": "Decodo/github-research",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 3,
+  "updatedAt": "2026-12-13T17:22:49Z",
+  "url": "https://github.com/Decodo/github-research"
  },
  {
   "createdAt": "2023-10-14T18:31:37Z",
@@ -2143,18 +2177,6 @@
   "stargazersCount": 3,
   "updatedAt": "2026-10-14T16:59:18Z",
   "url": "https://github.com/LerpKey/source-grounded-research"
- },
- {
-  "createdAt": "2026-07-23T01:38:05Z",
-  "description": "Private-traffic expert team \u00b7 Majia hands-on edition: in-store private-domain scenarios, execution methods and member data collaboration \u00b7 v1.5.0",
-  "forksCount": 0,
-  "fullName": "maojiebc/majia-siyu-team",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 3,
-  "updatedAt": "2026-11-05T19:18:21Z",
-  "url": "https://github.com/maojiebc/majia-siyu-team",
-  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-09-12T10:21:48Z",
@@ -2422,6 +2444,17 @@
   "url": "https://github.com/ABRWebNApps/creata"
  },
  {
+  "createdAt": "2026-07-06T15:27:40Z",
+  "description": "Curated AI-agent research, market analysis, product discovery, and Python CLI tools by AdvancingTitans.",
+  "forksCount": 0,
+  "fullName": "AdvancingTitans/awesome-ai-agent-research-tools",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 2,
+  "updatedAt": "2026-12-09T16:03:36Z",
+  "url": "https://github.com/AdvancingTitans/awesome-ai-agent-research-tools"
+ },
+ {
   "createdAt": "2026-06-11T13:51:18Z",
   "description": "AI research agent for trend discovery, public-source analysis, and Lark-ready Chinese briefs.",
   "forksCount": 0,
@@ -2587,17 +2620,6 @@
   "url": "https://github.com/Bigibyte/research-markets-competitors-apis"
  },
  {
-  "createdAt": "2026-08-12T10:22:40Z",
-  "description": "Cross-agent AI skill for generating consulting-grade PowerPoint decks.",
-  "forksCount": 1,
-  "fullName": "BotTony329/consulting-deck-skill",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 2,
-  "updatedAt": "2026-09-19T16:20:02Z",
-  "url": "https://github.com/BotTony329/consulting-deck-skill"
- },
- {
   "createdAt": "2026-10-05T03:39:13Z",
   "description": "MCP server for social listening: search Reddit, TikTok, YouTube, and Facebook comments for customer quotes, pain points, and ad hooks",
   "forksCount": 0,
@@ -2618,6 +2640,18 @@
   "stargazersCount": 2,
   "updatedAt": "2026-11-06T06:40:06Z",
   "url": "https://github.com/C-Kapsalis/value-pricing"
+ },
+ {
+  "createdAt": "2026-07-13T05:18:14Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "carboncmdr/ProductStrategistAgent",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 2,
+  "updatedAt": "2026-11-09T08:59:22Z",
+  "url": "https://github.com/carboncmdr/ProductStrategistAgent",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-03-20T10:00:31Z",
@@ -2708,17 +2742,6 @@
   "url": "https://github.com/dariomory/trendflow-js"
  },
  {
-  "createdAt": "2026-09-18T09:33:54Z",
-  "description": "Open-source GitHub trend research: track trending and emerging repositories, and run AI-powered keyword research across GitHub.",
-  "forksCount": 1,
-  "fullName": "Decodo/github-research",
-  "isArchived": false,
-  "language": "TypeScript",
-  "stargazersCount": 2,
-  "updatedAt": "2026-11-17T06:28:58Z",
-  "url": "https://github.com/Decodo/github-research"
- },
- {
   "createdAt": "2026-11-09T04:46:36Z",
   "description": "Idea Roaster: open-source Claude skill (SKILL.md) that brutally roasts startup ideas, MVPs & product plans. Real competitors, market data, Shark Tank-style investor view, tech-leader lenses, 3m\u20135y forecasts, failure case studies, 1\u201310 score & POOP/SLOP/FLOP verdict. No sugarcoating. By Dipto Thakur.",
   "forksCount": 0,
@@ -2740,6 +2763,17 @@
   "updatedAt": "2026-11-12T08:01:03Z",
   "url": "https://github.com/DNjoker/industry-insight",
   "descriptionTranslated": true
+ },
+ {
+  "createdAt": "2026-09-01T08:13:42Z",
+  "description": "Self-hosted, mission-bound social market research harness for collecting inspectable evidence and testing market hypotheses. Under development.",
+  "forksCount": 1,
+  "fullName": "fioenix/fn-ignis",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 2,
+  "updatedAt": "2026-12-13T16:50:53Z",
+  "url": "https://github.com/fioenix/fn-ignis"
  },
  {
   "createdAt": "2026-07-21T15:33:35Z",
@@ -2943,6 +2977,17 @@
   "url": "https://github.com/kiku-jw/market-signal-lab"
  },
  {
+  "createdAt": "2026-12-13T18:41:17Z",
+  "description": "An open source market analysing software where you can analyse almost any asset with your own tastytrades API.",
+  "forksCount": 1,
+  "fullName": "kltcode/Session-HL",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 2,
+  "updatedAt": "2026-12-13T19:21:59Z",
+  "url": "https://github.com/kltcode/Session-HL"
+ },
+ {
   "createdAt": "2026-06-13T09:28:06Z",
   "description": "Open-source Codex Skill for auditable cross-ecosystem research on similar tools and practical substitutes before building",
   "forksCount": 0,
@@ -3042,6 +3087,17 @@
   "stargazersCount": 2,
   "updatedAt": "2021-08-14T23:28:47Z",
   "url": "https://github.com/opinosis-analytics/blog-articles"
+ },
+ {
+  "createdAt": "2026-12-09T01:37:38Z",
+  "description": "Opinion-level review analysis: split each review into opinions with original evidence, for product research and iteration on Amazon, Walmart, TikTok Shop and more.",
+  "forksCount": 0,
+  "fullName": "pangolinfo/ecommerce-review-analysis",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 2,
+  "updatedAt": "2026-12-11T07:18:54Z",
+  "url": "https://github.com/pangolinfo/ecommerce-review-analysis"
  },
  {
   "createdAt": "2025-06-27T10:04:20Z",
@@ -3243,6 +3299,17 @@
   "url": "https://github.com/stefagnone/-Product-Positioning-Analysis-for-Philips-Consumer-Electronics"
  },
  {
+  "createdAt": "2026-06-08T09:32:48Z",
+  "description": "2026 Global Supply Chain & Logistics Intelligence Workbench (Bilignual-ZH/EN). Features 4s real-time ocean spot rate telemetry, 7 industry vertical deep-dives, Nearshoring/ESG risk modeling, and Gemini 2.5 Search Grounded RAG.",
+  "forksCount": 0,
+  "fullName": "SummerPapaya/supply-chain-industry-research-gemini",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 2,
+  "updatedAt": "2026-12-07T19:36:52Z",
+  "url": "https://github.com/SummerPapaya/supply-chain-industry-research-gemini"
+ },
+ {
   "createdAt": "2026-07-03T16:15:44Z",
   "description": "Repeatable company-research pipeline for Claude Code: seven cited, confidence-tagged dossiers per company.",
   "forksCount": 1,
@@ -3332,18 +3399,6 @@
   "url": "https://github.com/wyhnova/industry-deep-research-report"
  },
  {
-  "createdAt": "2026-07-13T05:18:14Z",
-  "description": "Product Strategist Scout | the assessment entry point, producing opportunity assessment reports. Product Strategist: research & strategy entry of a digital-product pipeline.",
-  "forksCount": 0,
-  "fullName": "xhqing/ProductStrategistAgent",
-  "isArchived": false,
-  "language": "",
-  "stargazersCount": 2,
-  "updatedAt": "2026-11-09T08:59:22Z",
-  "url": "https://github.com/xhqing/ProductStrategistAgent",
-  "descriptionTranslated": true
- },
- {
   "createdAt": "2026-11-05T12:18:44Z",
   "description": "AI knowledge base for the online theory exam of the National College Student Market Survey and Analysis Competition: searchable bank of 610 past mock questions, 18 chapters of knowledge cards, common-mistake explanations and an open-book answering guide",
   "forksCount": 0,
@@ -3354,6 +3409,17 @@
   "updatedAt": "2026-11-20T10:50:39Z",
   "url": "https://github.com/YiYiMi11/market-survey-ai-kb",
   "descriptionTranslated": true
+ },
+ {
+  "createdAt": "2026-12-07T09:24:41Z",
+  "description": "Claude Code plugin for strict startup and product idea validation: 10 AI agents run design thinking, market research, a red team and an evidence audit, then give a go/no-go verdict and a plan for what real users must verify.",
+  "forksCount": 1,
+  "fullName": "yunusyavuz16/evaluate-anything",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 2,
+  "updatedAt": "2026-12-09T07:48:21Z",
+  "url": "https://github.com/yunusyavuz16/evaluate-anything"
  },
  {
   "createdAt": "2026-08-08T09:01:35Z",
@@ -3534,6 +3600,17 @@
   "url": "https://github.com/AiInsightSuccess/New-Product-Sales-Forecasting-Conjoint-Analysis"
  },
  {
+  "createdAt": "2026-12-13T09:15:00Z",
+  "description": "An autonomous talent market intelligence agent powered by LangGraph, featuring human-in-the-loop validation, live job aggregation and automated market brief generation.",
+  "forksCount": 0,
+  "fullName": "aish717/talent-market-scout",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-14T05:19:40Z",
+  "url": "https://github.com/aish717/talent-market-scout"
+ },
+ {
   "createdAt": "2026-04-18T23:37:11Z",
   "description": "Survey-driven analysis of 162 Nigerian consumers showing durability, not price, drives phone purchases, with a named brand at highest switching risk.",
   "forksCount": 0,
@@ -3599,6 +3676,17 @@
   "stargazersCount": 1,
   "updatedAt": "2026-07-24T16:38:53Z",
   "url": "https://github.com/alusarinandini-lab/FoundrAI"
+ },
+ {
+  "createdAt": "2026-11-02T21:16:23Z",
+  "description": "Genesis v1.1.0 \u2014 100% free & open-source venture intelligence: 18-agent business decoding engine (Next.js + FastAPI) with SEC-filing revenue history, adversarial red-team simulator, and zero API keys.",
+  "forksCount": 0,
+  "fullName": "amanvicky/Genesis-Business-Decoding-Engine",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-11T15:28:42Z",
+  "url": "https://github.com/amanvicky/Genesis-Business-Decoding-Engine"
  },
  {
   "createdAt": "2026-07-30T16:49:24Z",
@@ -3742,17 +3830,6 @@
   "stargazersCount": 1,
   "updatedAt": "2026-12-07T03:13:46Z",
   "url": "https://github.com/api-evangelist/simile"
- },
- {
-  "createdAt": "2026-05-08T21:01:16Z",
-  "description": "SurveyMonkey \u2014 independent third-party profile of a public API surface, by API Evangelist. SurveyMonkey is a leading surveys and feedback platform. The SurveyMonkey API v3 is a REST API exposing surveys, pages, questions, collectors, contacts, responses, webhooks, users, teams, groups and benchmarks. Authenticated via OAuth 2.0 with scoped permissi",
-  "forksCount": 0,
-  "fullName": "api-evangelist/surveymonkey",
-  "isArchived": false,
-  "language": "",
-  "stargazersCount": 1,
-  "updatedAt": "2026-11-23T09:01:19Z",
-  "url": "https://github.com/api-evangelist/surveymonkey"
  },
  {
   "createdAt": "2026-08-02T08:39:15Z",
@@ -4254,6 +4331,17 @@
   "url": "https://github.com/Dilip-chendra/ResearchFlow.AI"
  },
  {
+  "createdAt": "2026-12-07T19:02:12Z",
+  "description": "Free agent skills for social media research. Find posts beating each creator's usual, rising videos, creator teardowns, comment and buying-question mining, weekly plans and reviews. ",
+  "forksCount": 0,
+  "fullName": "Distinctfulhq/social-media-skills",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-09T00:54:01Z",
+  "url": "https://github.com/Distinctfulhq/social-media-skills"
+ },
+ {
   "createdAt": "2025-05-21T20:45:29Z",
   "description": "SQL project analyzing sales data to identify top 3 Indian cities for Monday Coffee's physical store expansion.",
   "forksCount": 0,
@@ -4397,17 +4485,6 @@
   "url": "https://github.com/fc1206/pulse"
  },
  {
-  "createdAt": "2026-09-01T08:13:42Z",
-  "description": "Self-hosted, mission-bound social market research harness for collecting inspectable evidence and testing market hypotheses. Under development.",
-  "forksCount": 1,
-  "fullName": "fioenix/fn-ignis",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 1,
-  "updatedAt": "2026-11-12T12:25:46Z",
-  "url": "https://github.com/fioenix/fn-ignis"
- },
- {
   "createdAt": "2026-05-02T07:48:23Z",
   "description": "Find unmet needs for small businesses and everyday life across public communities. Free sources, evidence-linked research, GitHub as supporting evidence.",
   "forksCount": 0,
@@ -4461,6 +4538,40 @@
   "stargazersCount": 1,
   "updatedAt": "2026-02-23T10:04:56Z",
   "url": "https://github.com/Gitter09/Proof-Of-Work"
+ },
+ {
+  "createdAt": "2026-12-08T12:38:48Z",
+  "description": "Free Amazon scraper search app. Get 50 free requests every month. Enter a keyword and receive Amazon products, prices, discounts, ratings, sponsored ads and related searches as JSON. Open source React + Vite, MIT licensed.",
+  "forksCount": 1,
+  "fullName": "GramosoftAI/amazon-scraper-search",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-11T08:44:27Z",
+  "url": "https://github.com/GramosoftAI/amazon-scraper-search"
+ },
+ {
+  "createdAt": "2026-12-02T07:19:01Z",
+  "description": "Google Maps lead generation and competitor analysis: extract local business leads, benchmark competitors, and discover white-space markets by niche and location. API with CSV/JSON export. By GcrawlAI.",
+  "forksCount": 1,
+  "fullName": "GramosoftAI/google-maps-lead-generation",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-09T10:47:47Z",
+  "url": "https://github.com/GramosoftAI/google-maps-lead-generation"
+ },
+ {
+  "createdAt": "2026-12-10T15:13:12Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "gujixuan12-rgb/fengxiang",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-13T16:37:09Z",
+  "url": "https://github.com/gujixuan12-rgb/fengxiang",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-02-20T05:20:05Z",
@@ -4542,6 +4653,17 @@
   "descriptionTranslated": true
  },
  {
+  "createdAt": "2026-03-27T09:06:57Z",
+  "description": "MarketLens AI startup market research agent with 4-track Tavily search and React dashboard",
+  "forksCount": 1,
+  "fullName": "Hiak-Harsha/Start---Up-Market-Research-Analysis",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-12T13:38:48Z",
+  "url": "https://github.com/Hiak-Harsha/Start---Up-Market-Research-Analysis"
+ },
+ {
   "createdAt": "2025-08-09T17:57:15Z",
   "description": "\ud83d\udecd\ufe0f Scrape product data from the Rebecca Minkoff store for pricing, details, and media, enabling effective product tracking and market analysis.",
   "forksCount": 0,
@@ -4562,6 +4684,18 @@
   "stargazersCount": 1,
   "updatedAt": "2026-09-10T04:01:49Z",
   "url": "https://github.com/holman57/distributed-content-management"
+ },
+ {
+  "createdAt": "2026-11-04T01:46:26Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "Huangth310/streetbrief-market-research",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-11T12:50:26Z",
+  "url": "https://github.com/Huangth310/streetbrief-market-research",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-06-22T17:11:56Z",
@@ -4732,6 +4866,17 @@
   "url": "https://github.com/jithindeepjc/productfound"
  },
  {
+  "createdAt": "2026-12-11T16:54:32Z",
+  "description": "Open source, self-hosted deep research. Sends one brief to six AI researchers, verifies every claim against its source, and writes one PDF report.",
+  "forksCount": 0,
+  "fullName": "jmart80/redstring-research",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-11T17:04:55Z",
+  "url": "https://github.com/jmart80/redstring-research"
+ },
+ {
   "createdAt": "2026-10-27T05:10:11Z",
   "description": "Agent skill + Python pipeline to map product niches across multiple dimensions",
   "forksCount": 0,
@@ -4741,6 +4886,17 @@
   "stargazersCount": 1,
   "updatedAt": "2026-12-03T16:36:48Z",
   "url": "https://github.com/jmdevilleros/niche-map"
+ },
+ {
+  "createdAt": "2026-07-20T16:33:35Z",
+  "description": "Find recurring small-business pain points on Reddit and rank them by evidence (people, subreddits, weeks, money signals). Claude + Voyage pipeline over the Arctic Shift archive.",
+  "forksCount": 1,
+  "fullName": "jmgeorgh/reddit-opportunity-scanner",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-11T01:10:31Z",
+  "url": "https://github.com/jmgeorgh/reddit-opportunity-scanner"
  },
  {
   "createdAt": "2022-12-07T14:59:54Z",
@@ -5120,6 +5276,17 @@
   "url": "https://github.com/lice-ernier/Taobao-Product-Scraper"
  },
  {
+  "createdAt": "2026-12-10T14:24:53Z",
+  "description": "Open Benchmark for Social Simulation & Market Decision Pre-testing (30 Real-World & A/B Cases in China) \u2014 Parallel Variable Open Platform",
+  "forksCount": 0,
+  "fullName": "littlefatbird/parallel-variable-benchmark",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-13T00:15:30Z",
+  "url": "https://github.com/littlefatbird/parallel-variable-benchmark"
+ },
+ {
   "createdAt": "2026-02-11T07:37:36Z",
   "description": "A-share market research workspace using Python, BaoStock and recent news to analyze Chinese stocks, intraday trends and trading themes.",
   "forksCount": 0,
@@ -5129,6 +5296,18 @@
   "stargazersCount": 1,
   "updatedAt": "2026-08-25T13:44:04Z",
   "url": "https://github.com/liuzhao1225/JPark"
+ },
+ {
+  "createdAt": "2026-10-30T10:07:46Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "lucky-Luor/pm-skills",
+  "isArchived": false,
+  "language": "HTML",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-13T07:16:07Z",
+  "url": "https://github.com/lucky-Luor/pm-skills",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-01-15T13:05:01Z",
@@ -5265,17 +5444,6 @@
   "url": "https://github.com/maxin-dac/cameroon-banking-benchmark"
  },
  {
-  "createdAt": "2026-05-17T09:35:58Z",
-  "description": "Bloomberg-style market research in your browser. 57 tiled panels, linked workspaces, powerful commands, AI analysis, and free public market data.",
-  "forksCount": 0,
-  "fullName": "melpomenex/terminal",
-  "isArchived": false,
-  "language": "TypeScript",
-  "stargazersCount": 1,
-  "updatedAt": "2026-10-16T16:46:35Z",
-  "url": "https://github.com/melpomenex/terminal"
- },
- {
   "createdAt": "2022-01-28T18:27:46Z",
   "description": "A project on creating a new hypothetical venture and following the entrepreneurial process",
   "forksCount": 0,
@@ -5373,6 +5541,17 @@
   "stargazersCount": 1,
   "updatedAt": "2026-04-17T07:15:54Z",
   "url": "https://github.com/mothivenkatesh/strategy-skill"
+ },
+ {
+  "createdAt": "2026-12-08T05:38:14Z",
+  "description": "Turns a competitor list into sourced research boards: landscape, features, pricing, positioning and gaps.",
+  "forksCount": 0,
+  "fullName": "mrigankad/product-teardown",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-09T11:39:28Z",
+  "url": "https://github.com/mrigankad/product-teardown"
  },
  {
   "createdAt": "2026-11-13T02:44:13Z",
@@ -5565,6 +5744,17 @@
   "url": "https://github.com/NoushinN/Health-in-a-Box"
  },
  {
+  "createdAt": "2026-11-12T07:35:54Z",
+  "description": "Test a startup idea before you build it: an eight-phase conversation whose gates ask for evidence, a research service that collects public demand signals, and an export that hands the validated project to a coding agent.",
+  "forksCount": 0,
+  "fullName": "OfficialCodeVoyage/founder_idea_check",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-12T14:03:34Z",
+  "url": "https://github.com/OfficialCodeVoyage/founder_idea_check"
+ },
+ {
   "createdAt": "2026-06-02T20:31:26Z",
   "description": "Scrape product data (name, price, rating, reviews) from Turkey top marketplaces \u2014 Trendyol, Hepsiburada, n11 & Amazon TR. Residential proxies bypass anti-bot. Apify Actor.",
   "forksCount": 0,
@@ -5720,18 +5910,6 @@
   "url": "https://github.com/Premveer-Analytics/QCommerce-India-Case-Study"
  },
  {
-  "createdAt": "2026-10-19T03:23:39Z",
-  "description": "MarketOps: an MCP-driven market operations research pipeline with evidence-first contact route discovery, freshness checks and auditable reports",
-  "forksCount": 0,
-  "fullName": "ProfessorZhi/marketops",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 1,
-  "updatedAt": "2026-11-09T04:37:55Z",
-  "url": "https://github.com/ProfessorZhi/marketops",
-  "descriptionTranslated": true
- },
- {
   "createdAt": "2026-06-30T03:59:40Z",
   "description": "AI-agnostic research skill for creating evidence-backed ideal customer profiles, segments, journeys, and buying criteria.",
   "forksCount": 0,
@@ -5783,7 +5961,7 @@
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 1,
-  "updatedAt": "2026-08-28T20:11:17Z",
+  "updatedAt": "2026-12-10T01:34:21Z",
   "url": "https://github.com/Rain3Dmetrology/deep-market-research"
  },
  {
@@ -5827,8 +6005,19 @@
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 1,
-  "updatedAt": "2026-11-30T08:40:15Z",
+  "updatedAt": "2026-12-13T20:24:04Z",
   "url": "https://github.com/Really-y/verified-research"
+ },
+ {
+  "createdAt": "2026-12-07T18:51:38Z",
+  "description": "See who already sells what you sell, how they pitch it, and what they changed this week. CLI + Claude skill.",
+  "forksCount": 0,
+  "fullName": "realmarketlabs/realmarket-competitors",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-07T18:55:31Z",
+  "url": "https://github.com/realmarketlabs/realmarket-competitors"
  },
  {
   "createdAt": "2026-11-27T09:39:24Z",
@@ -5862,6 +6051,18 @@
   "stargazersCount": 1,
   "updatedAt": "2026-10-31T15:01:54Z",
   "url": "https://github.com/RishabJainhub/market-research-pipeline"
+ },
+ {
+  "createdAt": "2026-12-09T05:39:25Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "ritaaaa0919-alt/tradeos-export-audit",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-10T12:25:15Z",
+  "url": "https://github.com/ritaaaa0919-alt/tradeos-export-audit",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2025-11-11T22:32:21Z",
@@ -6117,6 +6318,17 @@
   "url": "https://github.com/spinov001-art/reddit-data-toolkit"
  },
  {
+  "createdAt": "2026-12-14T00:14:48Z",
+  "description": "A Growth Marketing Claude plugin that runs on your device: turn YouTube, TikTok and Instagram links into verified transcripts, growth analysis, citable quotes and Hook/Body/CTA options.",
+  "forksCount": 0,
+  "fullName": "sproutsfyi/cliplens",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-14T05:29:59Z",
+  "url": "https://github.com/sproutsfyi/cliplens"
+ },
+ {
   "createdAt": "2026-03-25T17:03:25Z",
   "description": "Raccolta di skills modulari per Claude Code: revisione critica, ricerca di mercato e creazione di nuove skills. Estendi le capacit\u00e0 di Claude con competenze specializzate.",
   "forksCount": 0,
@@ -6148,17 +6360,6 @@
   "stargazersCount": 1,
   "updatedAt": "2026-09-18T22:25:41Z",
   "url": "https://github.com/suleymanbagirgan/beforebuild"
- },
- {
-  "createdAt": "2026-06-08T09:32:48Z",
-  "description": "2026 Global Supply Chain & Logistics Intelligence Workbench (Bilignual-ZH/EN). Features 4s real-time ocean spot rate telemetry, 7 industry vertical deep-dives, Nearshoring/ESG risk modeling, and Gemini 2.5 Search Grounded RAG.",
-  "forksCount": 0,
-  "fullName": "SummerPapaya/supply-chain-industry-research-gemini",
-  "isArchived": false,
-  "language": "TypeScript",
-  "stargazersCount": 1,
-  "updatedAt": "2026-10-21T10:49:41Z",
-  "url": "https://github.com/SummerPapaya/supply-chain-industry-research-gemini"
  },
  {
   "createdAt": "2026-12-05T07:21:22Z",
@@ -6294,6 +6495,17 @@
   "url": "https://github.com/tomaszwi66/agentflow"
  },
  {
+  "createdAt": "2023-11-17T01:49:53Z",
+  "description": "Quantitative content analysis of 19 Toronto food & beverage social enterprises to develop strategic growth recommendations for the Regent Park Catering Collective (RPCC). Presented directly to RPCC leadership (A-grade capstone research, Ryerson/TMU).",
+  "forksCount": 0,
+  "fullName": "tookhan1/Social-Enterprise-Analysis-Presentation",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-12T04:56:40Z",
+  "url": "https://github.com/tookhan1/Social-Enterprise-Analysis-Presentation"
+ },
+ {
   "createdAt": "2025-08-22T04:35:26Z",
   "description": "AI-powered qualitative research analysis system for market research transcripts",
   "forksCount": 0,
@@ -6336,17 +6548,6 @@
   "stargazersCount": 1,
   "updatedAt": "2026-08-01T13:35:27Z",
   "url": "https://github.com/ujjwalks/buyer-lens"
- },
- {
-  "createdAt": "2026-07-17T19:54:53Z",
-  "description": "Track Signal \u2014 brand-tracking wave comparison with intervals, multiple-comparison control, and declared practical thresholds: movement separated from tracker noise",
-  "forksCount": 0,
-  "fullName": "UlrikErlingsen/brand-tracking",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 1,
-  "updatedAt": "2026-10-05T06:28:23Z",
-  "url": "https://github.com/UlrikErlingsen/brand-tracking"
  },
  {
   "createdAt": "2026-07-13T23:59:56Z",
@@ -6481,6 +6682,17 @@
   "url": "https://github.com/vincentlauriat/AuditViewer"
  },
  {
+  "createdAt": "2025-09-19T17:23:32Z",
+  "description": "This workflow uses n8n to scrape news from RSS feeds, identify key industry themes, and export reports on their volume, tone, and trajectory.",
+  "forksCount": 1,
+  "fullName": "VipinMI2024/D2C-Industry-Trend-Miner",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-13T23:15:07Z",
+  "url": "https://github.com/VipinMI2024/D2C-Industry-Trend-Miner"
+ },
+ {
   "createdAt": "2026-03-03T14:57:55Z",
   "description": "AI-powered market research system using CrewAI to automate market analysis, competitor research, customer insights, product strategy, and business reports with a Streamlit interface.",
   "forksCount": 1,
@@ -6524,6 +6736,17 @@
   "stargazersCount": 1,
   "updatedAt": "2026-07-08T03:44:04Z",
   "url": "https://github.com/xinian8684-sudo/social-media-market-research-skill"
+ },
+ {
+  "createdAt": "2026-12-09T20:52:16Z",
+  "description": "Free Claude skill: PM-grade product teardowns from public data, with a source and confidence tag on every claim.",
+  "forksCount": 0,
+  "fullName": "yashterdayyyy/teardown",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 1,
+  "updatedAt": "2026-12-10T09:58:35Z",
+  "url": "https://github.com/yashterdayyyy/teardown"
  },
  {
   "createdAt": "2026-12-02T15:52:51Z",
@@ -6625,6 +6848,18 @@
   "stargazersCount": 0,
   "updatedAt": "2026-08-05T12:54:53Z",
   "url": "https://github.com/0netervezer0/just_analyse_this_ebay"
+ },
+ {
+  "createdAt": "2026-12-14T08:44:47Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "19323195791-ux/fruit-variety-research",
+  "isArchived": false,
+  "language": "HTML",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T08:47:32Z",
+  "url": "https://github.com/19323195791-ux/fruit-variety-research",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-11-13T22:57:21Z",
@@ -6806,6 +7041,17 @@
   "url": "https://github.com/AdamAdamiro/claude-skills"
  },
  {
+  "createdAt": "2026-12-12T09:51:10Z",
+  "description": "Competitive intelligence and market trend analysis of the Indian telecom industry using Excel, TRAI data, weighted benchmarking, SWOT and strategic recommendations.",
+  "forksCount": 0,
+  "fullName": "AdarshYadav-Works/Indian-Telecom-Competitor-Analysis",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T10:11:22Z",
+  "url": "https://github.com/AdarshYadav-Works/Indian-Telecom-Competitor-Analysis"
+ },
+ {
   "createdAt": "2026-09-08T14:19:20Z",
   "description": "Multi-agent Claude Code skill that turns a brief into a full competitive analysis report \u2014 parallel research, versioned         self-critique loops, bilingual RO/EN PDF output",
   "forksCount": 0,
@@ -6959,17 +7205,6 @@
   "stargazersCount": 0,
   "updatedAt": "2026-09-18T03:28:52Z",
   "url": "https://github.com/agenticluke/evidence-research-plus"
- },
- {
-  "createdAt": "2026-04-24T11:41:48Z",
-  "description": "Researcho is the AI Researcher agent, conducting market research, competitive analysis, and technology evaluations.",
-  "forksCount": 0,
-  "fullName": "Agents-Foundry/legacy-aief-researcho",
-  "isArchived": true,
-  "language": "",
-  "stargazersCount": 0,
-  "updatedAt": "2026-11-29T03:11:22Z",
-  "url": "https://github.com/Agents-Foundry/legacy-aief-researcho"
  },
  {
   "createdAt": "2026-10-22T16:49:34Z",
@@ -7272,17 +7507,6 @@
   "url": "https://github.com/alialtunar/review-miner-mcp"
  },
  {
-  "createdAt": "2026-12-01T14:29:11Z",
-  "description": "Claude skill: Phase 1 market and competitor research for any product (marketplaces, e-commerce, phone stores, apps) as one visual, branded HTML page",
-  "forksCount": 0,
-  "fullName": "alielmayyah/claude-market-research-skill",
-  "isArchived": false,
-  "language": "HTML",
-  "stargazersCount": 0,
-  "updatedAt": "2026-12-01T14:29:24Z",
-  "url": "https://github.com/alielmayyah/claude-market-research-skill"
- },
- {
   "createdAt": "2026-04-14T12:05:52Z",
   "description": "Scrapes motherboard market data from Newegg (US), Kakaku.com (JP) and Danawa (KR), builds self-contained HTML dashboards and emails them. Scheduled runs paused; reports run locally on demand.",
   "forksCount": 0,
@@ -7325,17 +7549,6 @@
   "stargazersCount": 0,
   "updatedAt": "2025-12-05T20:03:09Z",
   "url": "https://github.com/alxytaylor41/cdiscount-product-details-scraper"
- },
- {
-  "createdAt": "2026-11-02T21:16:23Z",
-  "description": "Genesis v1.1.0 \u2014 100% free & open-source venture intelligence: 18-agent business decoding engine (Next.js + FastAPI) with SEC-filing revenue history, adversarial red-team simulator, and zero API keys.",
-  "forksCount": 0,
-  "fullName": "amanvicky/Genesis-Business-Decoding-Engine",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 0,
-  "updatedAt": "2026-11-12T16:22:37Z",
-  "url": "https://github.com/amanvicky/Genesis-Business-Decoding-Engine"
  },
  {
   "createdAt": "2026-09-17T06:00:38Z",
@@ -7393,6 +7606,17 @@
   "url": "https://github.com/Anakha-Rajan/market-sizing-engine"
  },
  {
+  "createdAt": "2026-12-13T06:51:09Z",
+  "description": "Local Taiwan stock market research with PTT Stock, Chinese FinBERT, and public market data. Explore social sentiment, sector discussion trends, and options data.",
+  "forksCount": 0,
+  "fullName": "anan1999/taiwan-stock-sentiment",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T12:19:06Z",
+  "url": "https://github.com/anan1999/taiwan-stock-sentiment"
+ },
+ {
   "createdAt": "2026-11-11T22:07:58Z",
   "description": "Landscape study of UK data and analytics consultancies using Companies House data: cleaning 5.7M records in SQL, removing shared-address registrations, and screening a random sample of 60 firms for a verifiable working business.",
   "forksCount": 0,
@@ -7404,14 +7628,25 @@
   "url": "https://github.com/ananyarajawat2801-dot/uk-data-consultancies"
  },
  {
+  "createdAt": "2026-12-11T19:04:00Z",
+  "description": "Turn one phrase into a sourced market map of every company in a market, or check your company against its competitors (AI gaps first). Built from the live web with Olostep.",
+  "forksCount": 2,
+  "fullName": "Anasyaseen92/Open-Market-Map",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T19:27:24Z",
+  "url": "https://github.com/Anasyaseen92/Open-Market-Map"
+ },
+ {
   "createdAt": "2026-11-17T20:31:03Z",
-  "description": "Chrome Web Store Scraper for Apify - extensions by search or category with users, rating, version and developer website, email, phone and address.",
+  "description": "Scrape Chrome Web Store extensions with users, ratings and developer emails. Leads for SaaS and extension buyers.",
   "forksCount": 0,
   "fullName": "andersonjames38phd-cpu/chrome-extension-leads",
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-17T20:31:11Z",
+  "updatedAt": "2026-12-10T09:08:56Z",
   "url": "https://github.com/andersonjames38phd-cpu/chrome-extension-leads"
  },
  {
@@ -7422,7 +7657,7 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-23T19:01:15Z",
+  "updatedAt": "2026-12-09T22:35:27Z",
   "url": "https://github.com/andersonjames38phd-cpu/firefox-addons"
  },
  {
@@ -7433,7 +7668,7 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-27T09:54:37Z",
+  "updatedAt": "2026-12-09T22:35:16Z",
   "url": "https://github.com/andersonjames38phd-cpu/jetbrains-plugins"
  },
  {
@@ -7444,7 +7679,7 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-26T08:20:41Z",
+  "updatedAt": "2026-12-09T22:35:21Z",
   "url": "https://github.com/andersonjames38phd-cpu/vscode-extensions"
  },
  {
@@ -7455,7 +7690,7 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-23T19:00:39Z",
+  "updatedAt": "2026-12-09T22:35:30Z",
   "url": "https://github.com/andersonjames38phd-cpu/wordpress-plugins"
  },
  {
@@ -7988,6 +8223,17 @@
   "url": "https://github.com/api-evangelist/survata"
  },
  {
+  "createdAt": "2026-05-08T21:01:16Z",
+  "description": "SurveyMonkey \u2014 independent third-party profile of a public API surface, by API Evangelist. SurveyMonkey is a leading surveys and feedback platform. The SurveyMonkey API v3 is a REST API exposing surveys, pages, questions, collectors, contacts, responses, webhooks, users, teams, groups and benchmarks. Authenticated via OAuth 2.0 with scoped permissi",
+  "forksCount": 0,
+  "fullName": "api-evangelist/surveymonkey",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T06:16:27Z",
+  "url": "https://github.com/api-evangelist/surveymonkey"
+ },
+ {
   "createdAt": "2026-08-02T01:22:36Z",
   "description": "Suzy \u2014 independent third-party profile of a public API surface, by API Evangelist. Suzy is an AI-driven consumer insights platform that unifies quantitative surveys (Suzy Insights), qualitative research (moderated Suzy Live IDIs and AI-moderated Suzy Speaks voice interviews), real-time cultural trend intelligence (Suzy Signals), and on-demand acces",
   "forksCount": 0,
@@ -8219,6 +8465,17 @@
   "url": "https://github.com/arseniybartenev/strimchik_game_sales_analysis"
  },
  {
+  "createdAt": "2026-12-08T14:32:21Z",
+  "description": "TAM SAM SOM Claude skills by Oria for calculating market size and reviewing assumptions and sensitivity.",
+  "forksCount": 0,
+  "fullName": "ArsenOria/oria-tam-sam-som-skills",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T14:32:34Z",
+  "url": "https://github.com/ArsenOria/oria-tam-sam-som-skills"
+ },
+ {
   "createdAt": "2026-10-15T09:14:49Z",
   "description": "Personal site of Arun N, PGDM at Thiagarajar School of Business. Portfolio, research on AI-led interviews, and llms.txt for AI assistants.",
   "forksCount": 0,
@@ -8393,6 +8650,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-06-05T17:14:59Z",
   "url": "https://github.com/asw84/synthetic_focus_group"
+ },
+ {
+  "createdAt": "2026-12-12T16:03:54Z",
+  "description": "An agentic talent intelligence platform that transforms hiring requirements into evidence-backed market research, compensation insights, skill intelligence and actionable hiring recommendations using LangGraph and human-in-the-loop orchestration.",
+  "forksCount": 0,
+  "fullName": "Aswinesag/talentscout",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T20:37:24Z",
+  "url": "https://github.com/Aswinesag/talentscout"
  },
  {
   "createdAt": "2026-10-19T07:01:53Z",
@@ -8815,12 +9083,12 @@
  {
   "createdAt": "2026-11-19T18:18:50Z",
   "description": "A data-ranked list of SaaS ideas: micro SaaS ideas you can build solo, B2B and vertical SaaS ideas, AI SaaS ideas, low-competition markets and crowded ones to avoid. Ranked by paying businesses, software density, customer complaints and revenue. Sponsored by BigIdeasDB.",
-  "forksCount": 0,
+  "forksCount": 1,
   "fullName": "bigideas-db/awesome-saas-ideas",
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-19T18:18:59Z",
+  "updatedAt": "2026-12-08T16:07:40Z",
   "url": "https://github.com/bigideas-db/awesome-saas-ideas"
  },
  {
@@ -8837,7 +9105,7 @@
  {
   "createdAt": "2026-08-26T11:19:38Z",
   "description": "GigCraft: public Fiverr gig sampling, keyword and market analysis, optional AI-assisted drafts, and a local TypeScript/FastAPI/MCP toolkit.",
-  "forksCount": 0,
+  "forksCount": 1,
   "fullName": "Bilalkhank10/my-data-analysis-project",
   "isArchived": false,
   "language": "Python",
@@ -8957,6 +9225,17 @@
   "url": "https://github.com/bnarasimha21/market-research-assistant"
  },
  {
+  "createdAt": "2026-12-08T19:20:08Z",
+  "description": "Markan: free remote MCP server with Steam game data and sales estimates (config and docs)",
+  "forksCount": 0,
+  "fullName": "BobbyDusk/markan-mcp",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T19:20:18Z",
+  "url": "https://github.com/BobbyDusk/markan-mcp"
+ },
+ {
   "createdAt": "2026-12-03T10:59:51Z",
   "description": "Reads your competitors' websites once a month and shows what changed, with a source link for every fact. Company cards in Markdown, dated snapshots, monthly issue as a web page and PDF.",
   "forksCount": 0,
@@ -9022,6 +9301,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-08-05T15:41:08Z",
   "url": "https://github.com/bradyjparker05-cell/market-trends-newsletter"
+ },
+ {
+  "createdAt": "2026-11-20T15:50:49Z",
+  "description": "Official integration guides for Brandexa MCP. Discover brands, retrieve company profiles, logos and colors, and benchmark brands using structured public brand data.",
+  "forksCount": 0,
+  "fullName": "brandexa-hq/brandexa",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T16:24:53Z",
+  "url": "https://github.com/brandexa-hq/brandexa"
  },
  {
   "createdAt": "2026-11-10T13:09:40Z",
@@ -9971,6 +10261,17 @@
   "url": "https://github.com/celaltokmak61/chrome-extension-scraper"
  },
  {
+  "createdAt": "2026-12-08T20:12:06Z",
+  "description": "RedCopilot by Certified Karma: AI chat and hosted MCP server for live Reddit marketing data. Every Certified Karma guide on Reddit research, marketing and accounts.",
+  "forksCount": 0,
+  "fullName": "certifiedkarma/redcopilot",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T20:15:01Z",
+  "url": "https://github.com/certifiedkarma/redcopilot"
+ },
+ {
   "createdAt": "2026-10-18T19:46:46Z",
   "description": "An agentic AI system to enhance business feasibility analysis and market research.",
   "forksCount": 0,
@@ -10182,13 +10483,13 @@
  },
  {
   "createdAt": "2026-09-29T14:33:04Z",
-  "description": "Free agent skills for 36 CleanScrape Apify Actors: reviews (app stores, Shopify, Steam), Google Trends, Jobs, News, Flights, Shopping and People Also Ask, Luma events, OCR and PDF text, Lighthouse audits, transcription, Telegram, TikTok Shop, Whatnot, tennis, ESPN and more. Existing exports first, clear costs.",
+  "description": "Free agent skills for 42 CleanScrape Apify Actors: reviews (app stores, Shopify, Steam), Google Trends, Jobs, News, Flights, Shopping and People Also Ask, Luma events, OCR and PDF text, Lighthouse audits, transcription, Telegram, TikTok Shop, Whatnot, tennis, ESPN and more. Existing exports first, clear costs.",
   "forksCount": 0,
   "fullName": "CleanScrape/agent-skills",
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-22T16:58:30Z",
+  "updatedAt": "2026-12-12T17:23:07Z",
   "url": "https://github.com/CleanScrape/agent-skills"
  },
  {
@@ -10457,6 +10758,17 @@
   "url": "https://github.com/cybersys735hsck/wps-inc-com-dealers-scraper"
  },
  {
+  "createdAt": "2026-12-13T08:48:46Z",
+  "description": "Claude Code skills that tell you what to build next from GitHub feature requests: rank unmet asks across repos, score ideas on a transparent 0-100 rubric, and get up to 2 evidence-backed ideas with a plan, or a clear don't-build-yet.",
+  "forksCount": 0,
+  "fullName": "d4r3topk/buildnext",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T20:55:27Z",
+  "url": "https://github.com/d4r3topk/buildnext"
+ },
+ {
   "createdAt": "2026-07-03T05:30:38Z",
   "description": "\u0410\u043d\u0430\u043b\u0438\u0437\u0430\u0442\u043e\u0440 \u043a\u043e\u043d\u043a\u0443\u0440\u0435\u043d\u0442\u043e\u0432 \u043d\u0438\u0448\u0438: \u0440\u0430\u0437\u0431\u043e\u0440 \u0441\u0430\u0439\u0442\u043e\u0432 \u043f\u043e \u0441\u0435\u0433\u043c\u0435\u043d\u0442\u0443, \u0446\u0435\u043d\u0430\u043c \u0438 \u0441\u0438\u0433\u043d\u0430\u043b\u0430\u043c \u0434\u043e\u0432\u0435\u0440\u0438\u044f (FastAPI + Vision-\u043c\u043e\u0434\u0435\u043b\u044c)",
   "forksCount": 0,
@@ -10557,13 +10869,13 @@
  },
  {
   "createdAt": "2026-09-02T00:03:29Z",
-  "description": "Gemini CLI extension for Adlicio: customer-voice research from Reddit, YouTube, TikTok, Amazon reviews and 25+ more sources over a hosted MCP server.",
+  "description": "Gemini CLI extension for Adlicio: scrape comments and reviews from Reddit, YouTube, TikTok, Amazon, Trustpilot and 30+ platforms via hosted MCP.",
   "forksCount": 0,
   "fullName": "daniel-ddtech/adlicio-gemini-extension",
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-12-03T16:03:48Z",
+  "updatedAt": "2026-12-09T05:32:29Z",
   "url": "https://github.com/daniel-ddtech/adlicio-gemini-extension"
  },
  {
@@ -10964,6 +11276,17 @@
   "descriptionTranslated": true
  },
  {
+  "createdAt": "2026-11-17T14:17:46Z",
+  "description": "Commercial intelligence for Indian procurement: live tenders, HS-code trade data and buyer discovery, scored on evidence.",
+  "forksCount": 0,
+  "fullName": "dmokariya/Bidzilla",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-09T07:27:10Z",
+  "url": "https://github.com/dmokariya/Bidzilla"
+ },
+ {
   "createdAt": "2024-03-28T17:06:45Z",
   "description": "This research presents a detailed analysis of the current state of lithium extraction and refinement, covering various sources such as brine pools, hard rock, recycled electronics, and coal ash. It outlines the specific methods employed, the capital investment required, and the main challenges faced in each process. ",
   "forksCount": 0,
@@ -11127,6 +11450,17 @@
   "stargazersCount": 0,
   "updatedAt": "2025-12-22T05:42:56Z",
   "url": "https://github.com/drosetreptapy1j/yellowbot-business-search-scraper"
+ },
+ {
+  "createdAt": "2026-12-12T18:58:13Z",
+  "description": "Claude skill that tests product ideas on simulated customers, using the SSR method from arXiv:2510.08338",
+  "forksCount": 0,
+  "fullName": "drox1o1/synthetic-consumer-panel",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T18:58:22Z",
+  "url": "https://github.com/drox1o1/synthetic-consumer-panel"
  },
  {
   "createdAt": "2026-09-05T16:20:31Z",
@@ -11777,7 +12111,7 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-04T13:10:52Z",
+  "updatedAt": "2026-12-11T00:00:59Z",
   "url": "https://github.com/FINGU-GRINDA/tradegraph"
  },
  {
@@ -11826,6 +12160,17 @@
   "url": "https://github.com/Fluenta-Team/fluenta-mcp"
  },
  {
+  "createdAt": "2026-12-13T05:55:55Z",
+  "description": "Local real estate research dashboard and U.S. county map with Census and FHFA data, customizable rankings, comparisons, and CSV exports.",
+  "forksCount": 0,
+  "fullName": "flupod/terravail",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T05:56:59Z",
+  "url": "https://github.com/flupod/terravail"
+ },
+ {
   "createdAt": "2025-12-13T22:03:55Z",
   "description": "Hobby Lobby product data extraction",
   "forksCount": 0,
@@ -11848,6 +12193,17 @@
   "url": "https://github.com/fluxpro858shawn/bbc-shop-us-scraper"
  },
  {
+  "createdAt": "2026-12-12T07:41:06Z",
+  "description": "Remote MCP server & agent manifests for RisingNiches \u2014 173,886 apps, 1,708 revenue-verified niches, and 15.5M+ store reviews.",
+  "forksCount": 0,
+  "fullName": "flyfoxCI/risingniches-mcp",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T07:41:12Z",
+  "url": "https://github.com/flyfoxCI/risingniches-mcp"
+ },
+ {
   "createdAt": "2026-04-28T22:23:32Z",
   "description": "A simple proxy workflow for web scraping, data collection, SEO monitoring, and regional research.",
   "forksCount": 0,
@@ -11857,6 +12213,39 @@
   "stargazersCount": 0,
   "updatedAt": "2026-04-28T22:28:01Z",
   "url": "https://github.com/fnwnwide123-boop/residential-datacenter-proxy-guide"
+ },
+ {
+  "createdAt": "2026-06-14T13:51:34Z",
+  "description": "MissionOS Njinga: public TypeScript interface for market signals and human-reviewed content drafts.",
+  "forksCount": 0,
+  "fullName": "ForOppdrag/missionos-agent-njinga",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T13:00:34Z",
+  "url": "https://github.com/ForOppdrag/missionos-agent-njinga"
+ },
+ {
+  "createdAt": "2026-12-09T06:45:18Z",
+  "description": "Portfolio case study of 20 packaging suppliers in Ukraine and Poland, with an Excel comparison, public sources and a procurement brief.",
+  "forksCount": 0,
+  "fullName": "Forunell/b2b-supplier-research",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T00:10:21Z",
+  "url": "https://github.com/Forunell/b2b-supplier-research"
+ },
+ {
+  "createdAt": "2026-12-09T20:38:58Z",
+  "description": "Telegram media planning for Ukrainian-language channels: 20 verified outlets, public placement prices, CPM analysis and an editable Excel budget model.",
+  "forksCount": 0,
+  "fullName": "Forunell/telegram-advertising-research",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T00:11:10Z",
+  "url": "https://github.com/Forunell/telegram-advertising-research"
  },
  {
   "createdAt": "2026-03-22T14:28:26Z",
@@ -11904,24 +12293,24 @@
  },
  {
   "createdAt": "2026-10-25T12:21:14Z",
-  "description": "A simulated focus group in one pass: ten everyday users and ten decision-makers react to your product in their own voices, then one synthesis with a scoreboard, deal-breakers and ranked changes.",
+  "description": "Claude Code skill that simulates a focus group in one pass: ten everyday users and ten decision-makers react in their own voices, followed by a synthesis with a scoreboard and ranked changes.",
   "forksCount": 0,
   "fullName": "GameOwerMedia/focus",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 0,
-  "updatedAt": "2026-10-25T12:21:40Z",
+  "updatedAt": "2026-12-08T12:20:23Z",
   "url": "https://github.com/GameOwerMedia/focus"
  },
  {
   "createdAt": "2026-10-25T12:21:43Z",
-  "description": "Symulowana grupa fokusowa na polski rynek: dziesi\u0119\u0107 zwyk\u0142ych os\u00f3b i dziesi\u0119\u0107 os\u00f3b decyzyjnych reaguje na produkt, potem jedna synteza z tablic\u0105 wynik\u00f3w i rankingiem zmian.",
+  "description": "Polish-market variant of the focus skill for Claude Code: ten everyday people and ten decision-makers react to a product, then one synthesis with a scoreboard and ranked changes.",
   "forksCount": 0,
   "fullName": "GameOwerMedia/focusPL",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 0,
-  "updatedAt": "2026-10-25T12:22:10Z",
+  "updatedAt": "2026-12-08T12:20:26Z",
   "url": "https://github.com/GameOwerMedia/focusPL"
  },
  {
@@ -11935,6 +12324,17 @@
   "updatedAt": "2026-07-28T08:30:50Z",
   "url": "https://github.com/gaoym121/fable5-roadmap",
   "descriptionTranslated": true
+ },
+ {
+  "createdAt": "2026-12-11T18:02:35Z",
+  "description": "Track daily sales for Etsy shops with an Apify Actor: Python and curl examples",
+  "forksCount": 0,
+  "fullName": "GeminiGeorge22/etsy-shop-sales-tracker-examples",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T18:02:43Z",
+  "url": "https://github.com/GeminiGeorge22/etsy-shop-sales-tracker-examples"
  },
  {
   "createdAt": "2026-11-24T21:24:13Z",
@@ -12003,6 +12403,17 @@
   "url": "https://github.com/georgepelal/demand-radar"
  },
  {
+  "createdAt": "2026-12-10T15:57:28Z",
+  "description": "Ready-made research tasks for your AI agent: how a market buys, why customers leave a product, what stops buyers. Built on hand-picked buyer demand from Getwarmleads.",
+  "forksCount": 0,
+  "fullName": "Getwarmleads/agent-recipes",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-10T16:33:52Z",
+  "url": "https://github.com/Getwarmleads/agent-recipes"
+ },
+ {
   "createdAt": "2024-06-02T09:48:17Z",
   "description": "Healthcare Market Research ",
   "forksCount": 0,
@@ -12012,6 +12423,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-11-07T15:42:45Z",
   "url": "https://github.com/getzero11/getzero11.github.io"
+ },
+ {
+  "createdAt": "2026-12-10T01:29:13Z",
+  "description": "",
+  "forksCount": 0,
+  "fullName": "gewenbo01-debug/nichepulse-x402",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-10T01:29:27Z",
+  "url": "https://github.com/gewenbo01-debug/nichepulse-x402"
  },
  {
   "createdAt": "2025-12-15T11:55:47Z",
@@ -12059,13 +12481,13 @@
  },
  {
   "createdAt": "2026-11-18T19:55:26Z",
-  "description": "November 18, 2026, VSTU coursework with Daniil Hristich. Task: present a waste-accounting SaaS idea for Belarusian SMEs and the full assignment solution online. Solution: eko-norma - a static landing and reshenie.html page with a 7-question brief, TAM / SAM / SOM model, SWOT, readiness checklist and docx documents, hosted on GitHub Pages.",
+  "description": "Waste-accounting SaaS idea for Belarusian SMEs: landing, TAM/SAM/SOM, SWOT and coursework docs",
   "forksCount": 0,
   "fullName": "glcskl/eko-norma",
   "isArchived": false,
   "language": "HTML",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-26T16:30:13Z",
+  "updatedAt": "2026-12-14T16:25:11Z",
   "url": "https://github.com/glcskl/eko-norma"
  },
  {
@@ -12113,6 +12535,17 @@
   "url": "https://github.com/gorop51-2/Video-Games-Market-Analysis"
  },
  {
+  "createdAt": "2026-11-26T23:40:30Z",
+  "description": "Agent skills for social media research: viral outliers, Reddit pain points, competitor ad teardowns, influencer shortlists, app reviews, trend radar, launch buzz, lead signals. 82 platforms. Claude Code, Codex, Cursor, Gemini CLI.",
+  "forksCount": 0,
+  "fullName": "groundsocial/groundsocial-skills",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-07T18:49:37Z",
+  "url": "https://github.com/groundsocial/groundsocial-skills"
+ },
+ {
   "createdAt": "2026-07-09T20:00:59Z",
   "description": "\ud83d\udef0\ufe0f Pick up to 10 countries, see their trending searches as bubble charts \u2014 what is trending everywhere vs. only locally.",
   "forksCount": 0,
@@ -12144,6 +12577,18 @@
   "stargazersCount": 0,
   "updatedAt": "2026-09-02T18:43:21Z",
   "url": "https://github.com/gturkmenlabs/software-opportunity-miner"
+ },
+ {
+  "createdAt": "2026-12-14T03:11:29Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "GUOLZAI/market-observatory",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T03:12:07Z",
+  "url": "https://github.com/GUOLZAI/market-observatory",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-10-20T00:03:25Z",
@@ -12210,6 +12655,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-10-05T11:13:43Z",
   "url": "https://github.com/HAMIS-CHEEMA/Car-Dashboard"
+ },
+ {
+  "createdAt": "2026-12-12T07:32:10Z",
+  "description": "Business analysis: where should a regional SME compete after a province merger? Search demand, prices and Google visibility for Tay Ninh & Long An, Vietnam - reproducible pipeline + BA artefacts",
+  "forksCount": 0,
+  "fullName": "handao2303/local-search-market-intelligence",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T07:33:10Z",
+  "url": "https://github.com/handao2303/local-search-market-intelligence"
  },
  {
   "createdAt": "2026-10-26T13:01:09Z",
@@ -12365,6 +12821,17 @@
   "stargazersCount": 0,
   "updatedAt": "2025-12-15T20:54:50Z",
   "url": "https://github.com/hawkqueen674acl/skinnydip-london-scraper"
+ },
+ {
+  "createdAt": "2026-12-11T02:35:13Z",
+  "description": "Free client-side JavaScript Amazon review scraper (CSV export) + 140-phase AI prompt to turn Amazon reviews into market research, competitor gaps, defect analysis, and listing optimization.",
+  "forksCount": 0,
+  "fullName": "hazemelshtry/amazon-review-intelligence-kit",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T02:36:37Z",
+  "url": "https://github.com/hazemelshtry/amazon-review-intelligence-kit"
  },
  {
   "createdAt": "2026-09-24T21:24:06Z",
@@ -12622,17 +13089,6 @@
   "url": "https://github.com/hydntsi/Search-Behavior-Market-and-Opportunities-for-Apple-Music"
  },
  {
-  "createdAt": "2025-12-19T00:47:47Z",
-  "description": "Zillow real estate intelligence platform",
-  "forksCount": 0,
-  "fullName": "hyperlordnovaai/zillow-real-estate-intelligence-pro",
-  "isArchived": false,
-  "language": "",
-  "stargazersCount": 0,
-  "updatedAt": "2025-12-19T00:49:53Z",
-  "url": "https://github.com/hyperlordnovaai/zillow-real-estate-intelligence-pro"
- },
- {
   "createdAt": "2026-07-27T06:07:49Z",
   "description": "Research pipeline that answers one question before you write any code: is there a real App Store niche here?",
   "forksCount": 0,
@@ -12699,6 +13155,17 @@
   "url": "https://github.com/idnwim/DemandScope-AI-v1.6.2"
  },
  {
+  "createdAt": "2026-12-11T23:08:49Z",
+  "description": "Skill that compiles a design language into identity, design system and working UI/UX",
+  "forksCount": 0,
+  "fullName": "ifthenelse/designCompiler",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T20:25:48Z",
+  "url": "https://github.com/ifthenelse/designCompiler"
+ },
+ {
   "createdAt": "2026-11-25T09:28:49Z",
   "description": "Agent skill for open source launches. Research your audience, shape the message and branding, and prepare a README, demo, docs site, release workflows, package recipes, and social posts.",
   "forksCount": 0,
@@ -12706,8 +13173,20 @@
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-29T13:48:19Z",
+  "updatedAt": "2026-12-12T20:25:49Z",
   "url": "https://github.com/ifthenelse/oss-showcase"
+ },
+ {
+  "createdAt": "2026-12-08T10:14:05Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "igorsaevets/business-idei-open",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T10:15:49Z",
+  "url": "https://github.com/igorsaevets/business-idei-open",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2025-12-07T15:50:54Z",
@@ -12728,7 +13207,7 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-27T00:42:38Z",
+  "updatedAt": "2026-12-07T18:32:08Z",
   "url": "https://github.com/imaginechong-max/us-laundromat-permit-benchmarks"
  },
  {
@@ -12778,7 +13257,7 @@
  {
   "createdAt": "2026-08-04T05:54:42Z",
   "description": "A curated list of market intelligence tools, resources, templates, and guides for market sizing, industry research, and trend forecasting.",
-  "forksCount": 11,
+  "forksCount": 13,
   "fullName": "IntelCue/awesome-market-intelligence",
   "isArchived": false,
   "language": "",
@@ -13209,6 +13688,17 @@
   "url": "https://github.com/jonathancusandei-glitch/tcc-viabilidade-startup-nourish"
  },
  {
+  "createdAt": "2026-12-12T15:29:33Z",
+  "description": "60 tools for AI and markets, each with one question to check before trusting the output. Includes an offline searchable guide.",
+  "forksCount": 0,
+  "fullName": "Joshglobal/financial-agent-atlas",
+  "isArchived": false,
+  "language": "HTML",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T15:54:57Z",
+  "url": "https://github.com/Joshglobal/financial-agent-atlas"
+ },
+ {
   "createdAt": "2026-12-03T11:32:10Z",
   "description": "Build a market model from the transactions behind it. Trace assumptions to evidence, follow the calculations year by year, and leave the work in an Excel workbook you can inspect and recalculate.",
   "forksCount": 0,
@@ -13331,6 +13821,17 @@
   "url": "https://github.com/JustJuice55/telegram-demand-index"
  },
  {
+  "createdAt": "2026-12-08T05:51:29Z",
+  "description": "Live real-estate, rental, vehicle, and service prices from public Telegram classifieds chats across 6 countries (UAE, Thailand, Vietnam, Turkey, USA, Russia). Open CSV/JSON dataset refreshed daily.",
+  "forksCount": 0,
+  "fullName": "JustJuice55/telegram-market-prices",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T05:51:40Z",
+  "url": "https://github.com/JustJuice55/telegram-market-prices"
+ },
+ {
   "createdAt": "2026-10-26T12:45:20Z",
   "description": "A CLI that collects LLM agent industry trends and leading companies through official APIs",
   "forksCount": 0,
@@ -13352,6 +13853,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-11-07T18:39:54Z",
   "url": "https://github.com/Jzeus222/MarketingDataAnalyticsPortfolio"
+ },
+ {
+  "createdAt": "2026-12-10T10:52:08Z",
+  "description": "Find the problems people will pay to solve. Free, open-source GummySearch replacement: reads Reddit, Hacker News, App Store, Google Play and G2 reviews, and ranks an audience's biggest problems with the posts that prove them.",
+  "forksCount": 0,
+  "fullName": "kaamz07/Whinelist",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-10T12:14:47Z",
+  "url": "https://github.com/kaamz07/Whinelist"
  },
  {
   "createdAt": "2026-07-08T10:22:01Z",
@@ -13387,17 +13899,6 @@
   "url": "https://github.com/kamathhrishi/tech_competitivelandscape"
  },
  {
-  "createdAt": "2026-10-05T16:21:31Z",
-  "description": "Aperture is a private, multi-user market watchlist built with Next.js. It combines live Yahoo Finance quotes with MongoDB-backed historical caching, responsive performance visualizations, focused ticker analysis, and LLM-ready data export.",
-  "forksCount": 0,
-  "fullName": "kanavgoyal898/Aperture_",
-  "isArchived": false,
-  "language": "JavaScript",
-  "stargazersCount": 0,
-  "updatedAt": "2026-11-13T20:46:20Z",
-  "url": "https://github.com/kanavgoyal898/Aperture_"
- },
- {
   "createdAt": "2025-06-25T06:04:28Z",
   "description": "Consumer segmentation & brand loyalty prediction for 600 profiles using K-Means clustering, Logistic Regression & Random Forest. Built for AXANTEUS market research agency. Built in R.",
   "forksCount": 0,
@@ -13431,6 +13932,17 @@
   "url": "https://github.com/Kartik281204/Earning-Sentiment-Analyzer"
  },
  {
+  "createdAt": "2026-12-06T02:20:16Z",
+  "description": "Know your market before you build: an evidence-backed report on your competitors. What they say and charge, a market map, battlecards and complaints nobody answers, each claim with its source quote checked by code. Portfolio project, work in progress.",
+  "forksCount": 0,
+  "fullName": "kashyap1551/rival-radar",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T22:54:36Z",
+  "url": "https://github.com/kashyap1551/rival-radar"
+ },
+ {
   "createdAt": "2026-05-16T07:57:45Z",
   "description": "\u0410\u043d\u0430\u043b\u0438\u0437\u0430\u0442\u043e\u0440 \u0440\u044b\u043d\u043a\u0430 IT-\u0432\u0430\u043a\u0430\u043d\u0441\u0438\u0439 \u0438 \u0437\u0430\u0440\u043f\u043b\u0430\u0442: \u0441\u043e\u0431\u0438\u0440\u0430\u0435\u0442 \u043f\u0443\u0431\u043b\u0438\u0447\u043d\u0443\u044e \u0432\u044b\u0434\u0430\u0447\u0443 Habr Career, \u043d\u0430\u0445\u043e\u0434\u0438\u0442 \u0432\u043e\u0441\u0442\u0440\u0435\u0431\u043e\u0432\u0430\u043d\u043d\u044b\u0435 \u0444\u043e\u0440\u043c\u0443\u043b\u0438\u0440\u043e\u0432\u043a\u0438 \u0438 \u0440\u0443\u043a\u043e\u0432\u043e\u0434\u044f\u0449\u0438\u0435 IT-\u0440\u043e\u043b\u0438, \u0441\u0447\u0438\u0442\u0430\u0435\u0442 \u0441\u0440\u0435\u0434\u043d\u044e\u044e \u0437\u0430\u0440\u043f\u043b\u0430\u0442\u0443 \u0438 \u0444\u043e\u0440\u043c\u0438\u0440\u0443\u0435\u0442 Excel/PDF \u043e\u0442\u0447\u0435\u0442\u044b \u0441\u043e \u0441\u0441\u044b\u043b\u043a\u0430\u043c\u0438 \u043d\u0430 \u0430\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u0435 \u0432\u0430\u043a\u0430\u043d\u0441\u0438\u0438. \u041f\u0440\u043e\u0435\u043a\u0442 \u043d\u0435 \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043e\u0444\u0438\u0446\u0438\u0430\u043b\u044c\u043d\u044b\u043c \u043f\u0440\u043e\u0434\u0443\u043a\u0442\u043e\u043c Habr \u0438 \u043d\u0435 \u0430\u0444\u0444\u0438\u043b\u0438\u0440\u043e\u0432\u0430\u043d \u0441 Habr.",
   "forksCount": 0,
@@ -13462,6 +13974,28 @@
   "stargazersCount": 0,
   "updatedAt": "2026-09-13T14:58:50Z",
   "url": "https://github.com/kayabengisu/apples-stp-analysis"
+ },
+ {
+  "createdAt": "2026-12-14T01:10:05Z",
+  "description": "Claude plugin for Roblox market research: find trending games, size up a genre, compare competitors, and decide what to build. Unofficial.",
+  "forksCount": 0,
+  "fullName": "kcpcts/buildworthy",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T02:20:51Z",
+  "url": "https://github.com/kcpcts/buildworthy"
+ },
+ {
+  "createdAt": "2026-12-12T16:58:28Z",
+  "description": "A quick, free way to see if your product idea already exists. Find out if people want a product before you build it. Live market and demand research with Claude, on your own computer.",
+  "forksCount": 0,
+  "fullName": "kdanclark-tech/demand-check",
+  "isArchived": false,
+  "language": "HTML",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T17:21:06Z",
+  "url": "https://github.com/kdanclark-tech/demand-check"
  },
  {
   "createdAt": "2026-12-01T00:32:02Z",
@@ -13997,6 +14531,17 @@
   "url": "https://github.com/LaxmiSalimath24/Nykaa-Analysis"
  },
  {
+  "createdAt": "2026-12-10T22:11:11Z",
+  "description": "Data analytics portfolio featuring Python, statistical analysis, automated data collection and empirical market research.",
+  "forksCount": 0,
+  "fullName": "Lazowsky/Portfolio",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T01:17:15Z",
+  "url": "https://github.com/Lazowsky/Portfolio"
+ },
+ {
   "createdAt": "2026-02-07T18:45:43Z",
   "description": "\ud83c\udf0c Scrape and export comment data from Xiaohongshu, Reddit, and X.com to CSV, accessing detailed post and author info with ease.",
   "forksCount": 0,
@@ -14085,6 +14630,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-10-08T09:27:33Z",
   "url": "https://github.com/lhugic/moscow-catering-market-analysis"
+ },
+ {
+  "createdAt": "2026-03-11T06:23:19Z",
+  "description": "AI-powered market research agent that validates business concept demand using multi-platform data collection and LLM-driven semantic analysis.",
+  "forksCount": 0,
+  "fullName": "LiChudikang/tevo-research-agent",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-10T09:20:28Z",
+  "url": "https://github.com/LiChudikang/tevo-research-agent"
  },
  {
   "createdAt": "2026-07-18T06:59:14Z",
@@ -14244,6 +14800,17 @@
   "url": "https://github.com/LocalPulse-Enterprise/oracle-ai-app"
  },
  {
+  "createdAt": "2026-11-21T18:08:05Z",
+  "description": "Landing page para aplica\u00e7\u00e3o em dom\u00ednio adquirido.",
+  "forksCount": 0,
+  "fullName": "Lock-On-Official/lockons-site",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-07T17:55:25Z",
+  "url": "https://github.com/Lock-On-Official/lockons-site"
+ },
+ {
   "createdAt": "2026-08-23T15:12:20Z",
   "description": "Professional Chinese-language industry research Skill: turns industry, sector and company questions into an auditable research pipeline, with two templates and four stages, every number linked to a fact card, a counter-argument in each chapter, confidence grading and a final draft that passes automated checks with zero failures. For Claude Code and other agents that support the Agent Skills spec.",
   "forksCount": 0,
@@ -14397,17 +14964,6 @@
   "stargazersCount": 0,
   "updatedAt": "2026-10-17T23:19:27Z",
   "url": "https://github.com/luiz19190/Sprint10-mercado-de-restaurantes-LA"
- },
- {
-  "createdAt": "2026-11-14T19:16:52Z",
-  "description": "Simulate a crowd of customers discussing your offer on a forum, then survey them before and after. Inspired by MiroFish; works with Claude Code, Codex, Anthropic or OpenAI-compatible APIs.",
-  "forksCount": 0,
-  "fullName": "luizsilva-dev/crowdpanel",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 0,
-  "updatedAt": "2026-11-16T10:16:06Z",
-  "url": "https://github.com/luizsilva-dev/crowdpanel"
  },
  {
   "createdAt": "2026-01-15T13:15:30Z",
@@ -14828,6 +15384,17 @@
   "url": "https://github.com/manishaoh/Profit-driven-vs-Growth-driven-Case-Study"
  },
  {
+  "createdAt": "2026-12-09T16:54:26Z",
+  "description": "AI agent that researches, vets and plans business ideas end to end, powered by Claude.",
+  "forksCount": 0,
+  "fullName": "manitkshah/ventureforge",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T00:47:29Z",
+  "url": "https://github.com/manitkshah/ventureforge"
+ },
+ {
   "createdAt": "2026-10-18T07:22:12Z",
   "description": "Competitor intelligence dashboard prototype with Gemini-powered market data analysis, reports, and pitch pivots.",
   "forksCount": 0,
@@ -14861,6 +15428,17 @@
   "url": "https://github.com/mantas-glitch/reddit-intel"
  },
  {
+  "createdAt": "2026-12-12T17:42:06Z",
+  "description": "Already been built? Don't reinvent the wheel: check before your agent builds it. An agent skill that searches GitHub, GitHub Trending, Hacker News and npm, then gives a verdict: build, differentiate or skip. For Claude Code, Codex, Cursor, Gemini CLI and OpenCode. Zero dependencies.",
+  "forksCount": 0,
+  "fullName": "manuelpaulo/already-been-built",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T19:05:14Z",
+  "url": "https://github.com/manuelpaulo/already-been-built"
+ },
+ {
   "createdAt": "2025-04-23T11:49:21Z",
   "description": "Mobility Insight Bot (M.Eng. Thesis Application)",
   "forksCount": 0,
@@ -14870,6 +15448,17 @@
   "stargazersCount": 0,
   "updatedAt": "2025-10-18T21:20:07Z",
   "url": "https://github.com/Marawan-Y/Mobility-Insight-Bot"
+ },
+ {
+  "createdAt": "2026-12-09T01:16:23Z",
+  "description": "Pre-screen ad concepts with an AI persona panel, tested against a planted-concept check before trusting the ranking. https://marchj17.github.io/synthetic-concept-screen/",
+  "forksCount": 0,
+  "fullName": "marchj17/synthetic-concept-screen",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-09T01:31:20Z",
+  "url": "https://github.com/marchj17/synthetic-concept-screen"
  },
  {
   "createdAt": "2026-08-06T09:38:20Z",
@@ -14991,18 +15580,6 @@
   "stargazersCount": 0,
   "updatedAt": "2026-11-25T13:17:25Z",
   "url": "https://github.com/mauroemartinez/Importaciones_EPP_COVID-19_Pre_vs_Postpandemia"
- },
- {
-  "createdAt": "2026-10-26T18:55:56Z",
-  "description": "Interactive analysis platform for the market survey data of 'Tubo Gou Xiang Cheng', a national first-prize project in the Three Innovations competition | frequencies / chi-square / Spearman / Cronbach's \u03b1 hand-written in the front end | 400-sample simulated data calibrated to the report (honestly labelled)",
-  "forksCount": 0,
-  "fullName": "mayflower0829-afk/tubo-survey",
-  "isArchived": true,
-  "language": "JavaScript",
-  "stargazersCount": 0,
-  "updatedAt": "2026-12-06T16:10:24Z",
-  "url": "https://github.com/mayflower0829-afk/tubo-survey",
-  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-06-14T08:45:14Z",
@@ -15160,6 +15737,17 @@
   "url": "https://github.com/Michaela2024/market-intelligence-canvas"
  },
  {
+  "createdAt": "2026-08-05T13:54:12Z",
+  "description": "LLM-operated Python CLI, 11-table SQLite evidence ledger, and MCP server for structured browser-game market research (64 offline tests).",
+  "forksCount": 0,
+  "fullName": "MichaelCutajar/CrazyGames-Scrapper",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-10T22:52:54Z",
+  "url": "https://github.com/MichaelCutajar/CrazyGames-Scrapper"
+ },
+ {
   "createdAt": "2025-12-09T07:37:30Z",
   "description": "Zoominfo data scraping bot for email collection",
   "forksCount": 0,
@@ -15249,17 +15837,6 @@
   "url": "https://github.com/minchopm/market-brief-ai-docs"
  },
  {
-  "createdAt": "2026-10-16T12:47:33Z",
-  "description": "Official Minds ComfyUI node for image and video creative preference testing with selected AI audiences, embedded results, and native media selection.",
-  "forksCount": 1,
-  "fullName": "minds-ai-co/ComfyUI-Minds",
-  "isArchived": false,
-  "language": "JavaScript",
-  "stargazersCount": 0,
-  "updatedAt": "2026-10-22T14:01:39Z",
-  "url": "https://github.com/minds-ai-co/ComfyUI-Minds"
- },
- {
   "createdAt": "2026-11-14T13:56:48Z",
   "description": "(Description not in English; translation pending. See the repo.)",
   "forksCount": 0,
@@ -15267,7 +15844,7 @@
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-26T16:25:34Z",
+  "updatedAt": "2026-12-10T15:38:43Z",
   "url": "https://github.com/Misaka066/cryptobrief-agent",
   "descriptionTranslated": true
  },
@@ -15404,6 +15981,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-06-10T18:18:51Z",
   "url": "https://github.com/MoroccoLocalSupport/morocco-local-support"
+ },
+ {
+  "createdAt": "2026-11-24T01:06:43Z",
+  "description": "15 skills for 360-degree company research with Claude and ChatGPT: ownership, products, channels, buyers, claims, unit economics and decision synthesis. Installable plugin.",
+  "forksCount": 0,
+  "fullName": "motifplatforms/motif-company-360view",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-10T01:48:27Z",
+  "url": "https://github.com/motifplatforms/motif-company-360view"
  },
  {
   "createdAt": "2026-07-25T14:02:09Z",
@@ -15569,6 +16157,39 @@
   "stargazersCount": 0,
   "updatedAt": "2026-07-27T11:55:41Z",
   "url": "https://github.com/Nandhitharamesh13/connected-car-market-analysis"
+ },
+ {
+  "createdAt": "2026-12-09T16:13:11Z",
+  "description": "Observat\u00f3rio das casas de repouso e ILPIs no Brasil 2026, 2\u00aa edi\u00e7\u00e3o nacional: dados agregados (CSV) de ILPIs por estado, regi\u00e3o, capital e munic\u00edpio e Censo SUAS 2024 por UF. NanoIris para Casas de Repouso do Brasil, CC BY 4.0. DOI 10.5281/zenodo.25109254",
+  "forksCount": 0,
+  "fullName": "nanoiris-data/observatorio-casas-de-repouso-ilpi-2026",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T00:49:20Z",
+  "url": "https://github.com/nanoiris-data/observatorio-casas-de-repouso-ilpi-2026"
+ },
+ {
+  "createdAt": "2026-12-08T17:46:52Z",
+  "description": "Observat\u00f3rio da loca\u00e7\u00e3o de m\u00e1quinas no Brasil 2026: dados agregados (CSV) de locadoras por estado e pre\u00e7os p\u00fablicos de loca\u00e7\u00e3o (PNCP). NanoIris, CC BY 4.0. DOI 10.5281/zenodo.24979988",
+  "forksCount": 0,
+  "fullName": "nanoiris-data/observatorio-locacao-maquinas-2026",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T17:47:07Z",
+  "url": "https://github.com/nanoiris-data/observatorio-locacao-maquinas-2026"
+ },
+ {
+  "createdAt": "2026-12-08T17:46:36Z",
+  "description": "Osservatorio della consulenza ISO in Italia 2026: dati aggregati (CSV) su consulenti ISO per regione e prezzi ISO negli appalti pubblici ANAC. NanoIris, CC BY-SA 4.0. DOI 10.5281/zenodo.24979986",
+  "forksCount": 0,
+  "fullName": "nanoiris-data/osservatorio-consulenza-iso-2026",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T17:46:51Z",
+  "url": "https://github.com/nanoiris-data/osservatorio-consulenza-iso-2026"
  },
  {
   "createdAt": "2026-07-04T22:45:39Z",
@@ -15796,6 +16417,17 @@
   "url": "https://github.com/nishpn01/program-viability-assessment"
  },
  {
+  "createdAt": "2026-12-10T19:13:39Z",
+  "description": "Market & competitor trend intelligence from public Wikimedia pageviews: share of attention, growth, momentum, seasonality, audience device mix and an auto-generated strategic brief for 5 startup markets",
+  "forksCount": 0,
+  "fullName": "nishthaakalia/market-trend-intelligence",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-10T19:13:51Z",
+  "url": "https://github.com/nishthaakalia/market-trend-intelligence"
+ },
+ {
   "createdAt": "2026-07-26T14:18:59Z",
   "description": "Trust-first CAISO energy-market research API with official-source routing, provenance, and controlled web fallback.",
   "forksCount": 0,
@@ -15805,6 +16437,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-08-06T17:35:29Z",
   "url": "https://github.com/niteesh2207/CAISO-Market-Intelligence"
+ },
+ {
+  "createdAt": "2026-12-08T00:10:13Z",
+  "description": "A daily Solana research formula: scheduled multi-source ingestion, confirmed-signal thresholds, severity-routed alerts with deduplication, and stale-data guards.",
+  "forksCount": 0,
+  "fullName": "nmlyz/quiet-sunday-desk",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T00:10:41Z",
+  "url": "https://github.com/nmlyz/quiet-sunday-desk"
  },
  {
   "createdAt": "2026-11-22T05:54:10Z",
@@ -15838,17 +16481,6 @@
   "stargazersCount": 0,
   "updatedAt": "2026-09-02T20:49:55Z",
   "url": "https://github.com/OCP-69/260818_Business-Intell_Comp-research_Tool"
- },
- {
-  "createdAt": "2026-11-12T07:35:54Z",
-  "description": "Test a startup idea before you build it: an eight-phase conversation whose gates ask for evidence, a research service that collects public demand signals, and an export that hands the validated project to a coding agent.",
-  "forksCount": 0,
-  "fullName": "OfficialCodeVoyage/founder_idea_check",
-  "isArchived": false,
-  "language": "TypeScript",
-  "stargazersCount": 0,
-  "updatedAt": "2026-11-25T10:12:17Z",
-  "url": "https://github.com/OfficialCodeVoyage/founder_idea_check"
  },
  {
   "createdAt": "2026-11-27T20:41:01Z",
@@ -16040,6 +16672,17 @@
   "url": "https://github.com/on-me-builds/steam-launch-decision-brief-sample"
  },
  {
+  "createdAt": "2026-12-14T07:25:06Z",
+  "description": "OneFeedAPI \u00b7 Social data for developers and AI agents",
+  "forksCount": 0,
+  "fullName": "onefeedapi/onefeedapi",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T07:25:20Z",
+  "url": "https://github.com/onefeedapi/onefeedapi"
+ },
+ {
   "createdAt": "2026-06-11T05:04:19Z",
   "description": "Executive AI readiness, competitive intelligence, and pilot-planning workbench.",
   "forksCount": 0,
@@ -16194,6 +16837,17 @@
   "url": "https://github.com/orknn/deep-market-research"
  },
  {
+  "createdAt": "2026-12-13T23:34:24Z",
+  "description": "Turn a one-sentence product idea into A-Z research. 35 Claude Code agents write market sizing, competitor cards, customer voice, pricing, stack, infrastructure cost, SEO and launch notes into an Obsidian vault - every claim sourced, every unverified one flagged.",
+  "forksCount": 0,
+  "fullName": "osenturk26/agency-os",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T14:42:41Z",
+  "url": "https://github.com/osenturk26/agency-os"
+ },
+ {
   "createdAt": "2026-11-01T19:25:12Z",
   "description": "TypeScript SDK, CLI, Vercel AI SDK tools and MCP server for OriginalVoices: ask Digital Twins of real people from your code, terminal or agent.",
   "forksCount": 0,
@@ -16207,7 +16861,7 @@
  {
   "createdAt": "2026-03-08T22:02:16Z",
   "description": "Curated list of competitive intelligence tools, frameworks, and resources for startups and SaaS companies",
-  "forksCount": 14,
+  "forksCount": 15,
   "fullName": "oxnr/awesome-competitive-intelligence",
   "isArchived": false,
   "language": "",
@@ -16258,6 +16912,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-12-01T03:32:03Z",
   "url": "https://github.com/pangolinfo/pangolinfo-data-action"
+ },
+ {
+  "createdAt": "2026-12-12T15:04:31Z",
+  "description": "Bottom-up sizing of who can afford a small-ticket loan EMI in India, from 2,61,953 MoSPI household budgets (HCES 2023-24). Independent study, public data.",
+  "forksCount": 0,
+  "fullName": "parmarkalash75/indian-household-credit-capacity",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T19:41:28Z",
+  "url": "https://github.com/parmarkalash75/indian-household-credit-capacity"
  },
  {
   "createdAt": "2026-09-20T15:01:43Z",
@@ -16714,14 +17379,14 @@
   "descriptionTranslated": true
  },
  {
-  "createdAt": "2026-09-01T02:45:04Z",
+  "createdAt": "2026-12-10T01:19:58Z",
   "description": "Mines public complaint and build signal into grounded product-concept candidates \u2014 can be chained into qte77/agentic-market-research-to-gtm for GTM/PMF validation.",
   "forksCount": 0,
   "fullName": "qte77/agentic-signal-to-concept",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 0,
-  "updatedAt": "2026-10-31T21:32:06Z",
+  "updatedAt": "2026-12-10T01:20:43Z",
   "url": "https://github.com/qte77/agentic-signal-to-concept"
  },
  {
@@ -16945,6 +17610,28 @@
   "url": "https://github.com/ramahueesha/gumtree-com-listing-scraper"
  },
  {
+  "createdAt": "2026-10-21T11:55:52Z",
+  "description": "Exploratory data analysis of the Los Angeles restaurant market using Python, Pandas and Matplotlib to support business and investment decisions.",
+  "forksCount": 0,
+  "fullName": "ramalhoisa/los-angeles-restaurant-market-analysis",
+  "isArchived": false,
+  "language": "Jupyter Notebook",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T20:56:54Z",
+  "url": "https://github.com/ramalhoisa/los-angeles-restaurant-market-analysis"
+ },
+ {
+  "createdAt": "2026-10-12T14:38:16Z",
+  "description": "Historical video game sales analysis using Python, Pandas and statistical hypothesis testing to identify market trends, regional preferences and marketing opportunities.",
+  "forksCount": 0,
+  "fullName": "ramalhoisa/video-game-sales-analysis",
+  "isArchived": false,
+  "language": "Jupyter Notebook",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T21:50:21Z",
+  "url": "https://github.com/ramalhoisa/video-game-sales-analysis"
+ },
+ {
   "createdAt": "2025-12-27T00:46:15Z",
   "description": "AutoXR. End to end product design case study for an XR vehicle customization experience. Covers user research, conjoint driven tradeoffs, pricing, and launch strategy.",
   "forksCount": 0,
@@ -17033,6 +17720,17 @@
   "url": "https://github.com/ratul0/shopify-app-idea-validator"
  },
  {
+  "createdAt": "2026-12-11T12:28:41Z",
+  "description": "A Python-based manufacturing analytics toolkit for product-specific anomaly detection, robust statistical monitoring, batch quality analytics and interactive Streamlit visualization across emerging confectionery markets.",
+  "forksCount": 0,
+  "fullName": "ravindraaries/confectionery-quality-monitoring-toolkit",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T12:32:58Z",
+  "url": "https://github.com/ravindraaries/confectionery-quality-monitoring-toolkit"
+ },
+ {
   "createdAt": "2026-12-02T08:19:02Z",
   "description": "Technical reference framework for enterprise AI runtime security, agentic AI observability, API security testing and database protection, supported by KBV Research market intelligence.",
   "forksCount": 0,
@@ -17042,6 +17740,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-12-02T08:32:42Z",
   "url": "https://github.com/ravindraaries/enterprise-ai-security-observability"
+ },
+ {
+  "createdAt": "2026-12-08T11:11:25Z",
+  "description": "Python toolkit for functional beverage formulation stability and ingredient retention analytics.",
+  "forksCount": 0,
+  "fullName": "ravindraaries/functional-hydration-stability-analytics",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T11:14:22Z",
+  "url": "https://github.com/ravindraaries/functional-hydration-stability-analytics"
  },
  {
   "createdAt": "2026-12-01T13:39:00Z",
@@ -17109,17 +17818,6 @@
   "stargazersCount": 0,
   "updatedAt": "2026-08-16T10:28:14Z",
   "url": "https://github.com/red-chen/PoiseSight"
- },
- {
-  "createdAt": "2026-05-24T21:02:26Z",
-  "description": "GTM Research & Competitive AI Toolkit 2026 - Raine Soriano",
-  "forksCount": 0,
-  "fullName": "reem-plus/quiver-compass",
-  "isArchived": false,
-  "language": "HTML",
-  "stargazersCount": 0,
-  "updatedAt": "2026-11-12T10:38:47Z",
-  "url": "https://github.com/reem-plus/quiver-compass"
  },
  {
   "createdAt": "2017-06-06T21:11:38Z",
@@ -17552,6 +18250,17 @@
   "url": "https://github.com/sairajkashid-prog/course-market-intelligence"
  },
  {
+  "createdAt": "2026-12-12T21:11:29Z",
+  "description": "\ud83d\udcc8 an open-source, self-hosted financial terminal for the Indian stock market.",
+  "forksCount": 0,
+  "fullName": "salman0ansari/artha",
+  "isArchived": false,
+  "language": "Rust",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T08:42:04Z",
+  "url": "https://github.com/salman0ansari/artha"
+ },
+ {
   "createdAt": "2026-03-16T08:22:09Z",
   "description": "Claude Code Skill: mines competitor intelligence from Reddit. Automatically finds pain-point keywords, target communities and user posts, and analyses comment threads for competitor mentions and unmet needs.",
   "forksCount": 0,
@@ -17608,6 +18317,17 @@
   "url": "https://github.com/sanjayprakash-git/BA-Analysis_toolkit"
  },
  {
+  "createdAt": "2026-12-09T12:01:57Z",
+  "description": "Market Research Advisor's global intelligence library featuring market sizes, forecasts, industry trends, competitive landscapes, company insights, country-level analysis, structured datasets and research-backed FAQs. Includes attributed Ken Research insights",
+  "forksCount": 0,
+  "fullName": "sanyadigi18-afk/market-research-advisor",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-09T12:29:53Z",
+  "url": "https://github.com/sanyadigi18-afk/market-research-advisor"
+ },
+ {
   "createdAt": "2026-09-20T08:06:50Z",
   "description": "Evidence-first competitor intelligence automation kit",
   "forksCount": 0,
@@ -17650,6 +18370,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-11-26T16:40:10Z",
   "url": "https://github.com/Saurabh4141/my-blog"
+ },
+ {
+  "createdAt": "2026-07-12T15:08:07Z",
+  "description": "Local market-research dashboard: pulls market data, company news and SEC filings for a ticker and explains recent price moves.",
+  "forksCount": 0,
+  "fullName": "Saurabhkaran11/Evidence-alpha",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T00:37:02Z",
+  "url": "https://github.com/Saurabhkaran11/Evidence-alpha"
  },
  {
   "createdAt": "2026-04-02T14:54:02Z",
@@ -17695,6 +18426,17 @@
   "updatedAt": "2026-11-22T05:06:43Z",
   "url": "https://github.com/sean198604/product-research",
   "descriptionTranslated": true
+ },
+ {
+  "createdAt": "2026-12-12T08:44:51Z",
+  "description": "Four-layer China source packs for research agents: SEC filings, regulator notices, company registry, attention \u2014 every row with link, date and fetch time.",
+  "forksCount": 0,
+  "fullName": "seayeah12138-bit/china-source-pack",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T08:45:47Z",
+  "url": "https://github.com/seayeah12138-bit/china-source-pack"
  },
  {
   "createdAt": "2026-12-01T12:36:36Z",
@@ -17829,6 +18571,17 @@
   "url": "https://github.com/senavoh/wedge"
  },
  {
+  "createdAt": "2026-07-20T10:42:49Z",
+  "description": "Local-first market-research software. SL100 research preview: reproducible paper-trading rule-set research on synthetic data, evidence-integrity tooling and an open contribution pathway. Paper only. No live trading, no signals.",
+  "forksCount": 0,
+  "fullName": "sentinuitylabs/sentinuity-sovereign-systems",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T07:36:40Z",
+  "url": "https://github.com/sentinuitylabs/sentinuity-sovereign-systems"
+ },
+ {
   "createdAt": "2026-10-25T07:53:11Z",
   "description": "Taotao's A-share index research: large-cap vs small-cap performance, advancing stock counts and sample coverage, with data, commands and interpretation.",
   "forksCount": 0,
@@ -17933,6 +18686,18 @@
   "url": "https://github.com/shahiduzzamansony/us-small-business-market-intelligence"
  },
  {
+  "createdAt": "2026-10-17T12:51:18Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "shangchaovo/chartbridge",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T12:38:44Z",
+  "url": "https://github.com/shangchaovo/chartbridge",
+  "descriptionTranslated": true
+ },
+ {
   "createdAt": "2026-11-07T09:10:56Z",
   "description": "Claude Code plugin that researches a startup idea, critiques it, and drafts the pitch.",
   "forksCount": 0,
@@ -18022,6 +18787,28 @@
   "url": "https://github.com/Shevin0147/industry-deep-research-report"
  },
  {
+  "createdAt": "2026-12-11T12:37:16Z",
+  "description": "Competitor and pricing research reports for small sellers and creators \u2014 sample inside.",
+  "forksCount": 0,
+  "fullName": "shiguang2027/competitor-research-service",
+  "isArchived": false,
+  "language": "HTML",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T13:08:36Z",
+  "url": "https://github.com/shiguang2027/competitor-research-service"
+ },
+ {
+  "createdAt": "2026-12-11T10:47:35Z",
+  "description": "Find out what people actually hate about any product category, with every quote verified. Reddit + Hacker News + Claude, shaped around your goal.",
+  "forksCount": 0,
+  "fullName": "shihabbukhari/painminer",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T10:47:47Z",
+  "url": "https://github.com/shihabbukhari/painminer"
+ },
+ {
   "createdAt": "2026-08-07T01:07:40Z",
   "description": "Exercise: Create a site or blog from your GitHub repositories with GitHub Pages",
   "forksCount": 0,
@@ -18055,17 +18842,6 @@
   "url": "https://github.com/shivam21jodha/marriott-research-design"
  },
  {
-  "createdAt": "2026-11-26T23:40:30Z",
-  "description": "Agent skills for social media research: viral outliers, Reddit pain points, competitor ad teardowns, influencer shortlists, app reviews, trend radar, launch buzz, lead signals. 82 platforms. Claude Code, Codex, Cursor, Gemini CLI.",
-  "forksCount": 0,
-  "fullName": "shivanshmehendiratta/groundsocial-skills",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 0,
-  "updatedAt": "2026-12-04T07:22:29Z",
-  "url": "https://github.com/shivanshmehendiratta/groundsocial-skills"
- },
- {
   "createdAt": "2026-06-09T01:59:37Z",
   "description": "An agent that audits what AI assumes about a research topic, before fieldwork. Built on Microsoft Foundry.",
   "forksCount": 0,
@@ -18075,6 +18851,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-08-23T12:28:56Z",
   "url": "https://github.com/shiwakshir/brief-agent"
+ },
+ {
+  "createdAt": "2026-12-08T16:09:04Z",
+  "description": "Official Shoplist plugin, skills and MCP server for Claude Code, Codex, Cursor, VS Code and ChatGPT. Shopify store and app intelligence for AI agents.",
+  "forksCount": 0,
+  "fullName": "shoplist-org/shoplist-mcp",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T21:48:35Z",
+  "url": "https://github.com/shoplist-org/shoplist-mcp"
  },
  {
   "createdAt": "2026-05-04T04:27:46Z",
@@ -18089,13 +18876,13 @@
  },
  {
   "createdAt": "2026-07-17T13:12:56Z",
-  "description": "Find Real Customer Pain Points From Reddit in Seconds",
+  "description": "Check your startup idea against Reddit before you build.",
   "forksCount": 0,
   "fullName": "shubhambhatt037/ideafast-public",
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-12T11:26:32Z",
+  "updatedAt": "2026-12-13T05:20:34Z",
   "url": "https://github.com/shubhambhatt037/ideafast-public"
  },
  {
@@ -18187,6 +18974,17 @@
   "url": "https://github.com/SkyWalker2506/ccplugin-research-tools"
  },
  {
+  "createdAt": "2026-12-08T08:05:50Z",
+  "description": "Which B2B AI and agentic startup should a part-time solo developer build first? A skeptical, evidence-backed ranking of 130 ideas, 3,500+ companies and an interactive dashboard.",
+  "forksCount": 0,
+  "fullName": "Skywalkers-24/agentic-opportunity-atlas",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T08:06:17Z",
+  "url": "https://github.com/Skywalkers-24/agentic-opportunity-atlas"
+ },
+ {
   "createdAt": "2026-11-28T08:48:16Z",
   "description": "Choice-based conjoint for broadband plans: a D-efficient design, MNL and latent-class estimation, willingness to pay with delta-method intervals, and inattentive answers screened by simulated RLH.",
   "forksCount": 0,
@@ -18218,6 +19016,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-06-20T22:33:15Z",
   "url": "https://github.com/slomai1/saudi-university-transport-landscape-2026"
+ },
+ {
+  "createdAt": "2026-12-06T02:55:25Z",
+  "description": "Mentat Research: simulated audiences for 34 Indian states and UTs, built from public survey data. Rehearse a campaign before you book the media. Not a forecast.",
+  "forksCount": 0,
+  "fullName": "smolvivek/mentat-research",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-07T21:33:13Z",
+  "url": "https://github.com/smolvivek/mentat-research"
  },
  {
   "createdAt": "2026-11-05T17:07:34Z",
@@ -18558,7 +19367,7 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-12-06T13:23:55Z",
+  "updatedAt": "2026-12-13T19:00:39Z",
   "url": "https://github.com/stambolce/validate-survey-platform"
  },
  {
@@ -18595,6 +19404,17 @@
   "url": "https://github.com/stephotee/survey-qc-with-jev"
  },
  {
+  "createdAt": "2026-12-11T14:25:49Z",
+  "description": "Has someone already built your app idea? A TypeScript CLI and agent skill that finds existing rivals, their prices and how crowded the space is. Every claim links to a page the run opened, enforced in code.",
+  "forksCount": 0,
+  "fullName": "steve-cstech/someone-built-it",
+  "isArchived": false,
+  "language": "TypeScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-11T16:04:28Z",
+  "url": "https://github.com/steve-cstech/someone-built-it"
+ },
+ {
   "createdAt": "2026-08-01T15:15:43Z",
   "description": "Open-source deep research agent that verifies its own output: every cited URL liveness-checked, every finding attacked by adversarial verifiers.",
   "forksCount": 0,
@@ -18626,6 +19446,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-08-24T11:34:52Z",
   "url": "https://github.com/StudentOfAi/reddit-lead-gen-analytics"
+ },
+ {
+  "createdAt": "2026-12-08T01:08:39Z",
+  "description": "Shopify App Store MCP Server \u2014 Search Shopify apps, pricing plans, Built for Shopify badges, developer metadata & merchant reviews for Claude, Cursor & AI agents.",
+  "forksCount": 0,
+  "fullName": "studio001inc/shopify-app-store-mcp",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-08T01:08:45Z",
+  "url": "https://github.com/studio001inc/shopify-app-store-mcp"
  },
  {
   "createdAt": "2026-08-27T10:31:06Z",
@@ -18826,6 +19657,17 @@
   "url": "https://github.com/t-ushiro/japan-skills"
  },
  {
+  "createdAt": "2026-05-13T15:17:14Z",
+  "description": "lens turns public filings and market prices into a research label an agent can defend. Six research skills for AI agents: market regime, sector, company, catalyst, portfolio risk, and trade planning.",
+  "forksCount": 0,
+  "fullName": "taoquo/lens-skills",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-13T13:00:02Z",
+  "url": "https://github.com/taoquo/lens-skills"
+ },
+ {
   "createdAt": "2026-06-02T03:43:20Z",
   "description": "LLM-powered cryptocurrency market research agent using CrewAI, Groq, Exa Search, and Alpha Vantage for news analysis, price analysis, and automated report generation.",
   "forksCount": 0,
@@ -18842,9 +19684,9 @@
   "forksCount": 0,
   "fullName": "tazmir5566/market-research-sample",
   "isArchived": false,
-  "language": "",
+  "language": "Python",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-06T19:41:20Z",
+  "updatedAt": "2026-12-07T18:16:43Z",
   "url": "https://github.com/tazmir5566/market-research-sample"
  },
  {
@@ -18936,17 +19778,6 @@
   "url": "https://github.com/thejaytang/finance-exploration"
  },
  {
-  "createdAt": "2026-11-09T13:02:03Z",
-  "description": "Where to sell plugins: fees, payouts, review times and real plugin sales data for 24 plugin and app stores (Figma, JetBrains, Chrome, WordPress, Shopify, Apify). Free sample.",
-  "forksCount": 0,
-  "fullName": "theluckystrike/plugin-marketplace-atlas",
-  "isArchived": false,
-  "language": "",
-  "stargazersCount": 0,
-  "updatedAt": "2026-11-09T15:52:55Z",
-  "url": "https://github.com/theluckystrike/plugin-marketplace-atlas"
- },
- {
   "createdAt": "2026-09-01T10:11:40Z",
   "description": "Read-only Reddit research MCP server. Finds the subreddits where a topic is actually discussed, ranks threads by real conversation instead of upvotes, and returns verbatim quotes tagged by intent with a permalink on every one.",
   "forksCount": 0,
@@ -18978,6 +19809,17 @@
   "stargazersCount": 0,
   "updatedAt": "2026-04-28T09:59:57Z",
   "url": "https://github.com/thesouravburman/market-sentiment-analyser"
+ },
+ {
+  "createdAt": "2026-12-07T19:30:20Z",
+  "description": "Free Census + BLS market snapshot for any US city and trade. No dependencies, MIT.",
+  "forksCount": 0,
+  "fullName": "thetamlens/local-market-explorer",
+  "isArchived": false,
+  "language": "JavaScript",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-07T19:30:32Z",
+  "url": "https://github.com/thetamlens/local-market-explorer"
  },
  {
   "createdAt": "2026-08-22T10:54:37Z",
@@ -19099,6 +19941,18 @@
   "stargazersCount": 0,
   "updatedAt": "2026-11-10T15:09:00Z",
   "url": "https://github.com/TOB-L/yancec",
+  "descriptionTranslated": true
+ },
+ {
+  "createdAt": "2026-10-11T05:23:18Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "TokiQuantLab/toki-finance-daily",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-09T15:35:25Z",
+  "url": "https://github.com/TokiQuantLab/toki-finance-daily",
   "descriptionTranslated": true
  },
  {
@@ -19256,6 +20110,17 @@
   "url": "https://github.com/ULKUSU/new-shopify-stores-data"
  },
  {
+  "createdAt": "2026-07-17T19:54:53Z",
+  "description": "Track Signal \u2014 brand-tracking wave comparison with intervals, multiple-comparison control, and declared practical thresholds: movement separated from tracker noise",
+  "forksCount": 0,
+  "fullName": "UlrikErlingsen/brand-tracking",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T19:00:45Z",
+  "url": "https://github.com/UlrikErlingsen/brand-tracking"
+ },
+ {
   "createdAt": "2025-12-15T23:28:16Z",
   "description": "Big Life Journal product data",
   "forksCount": 0,
@@ -19377,6 +20242,17 @@
   "url": "https://github.com/vectorlanelabs/lacuna-locator"
  },
  {
+  "createdAt": "2026-11-17T23:15:07Z",
+  "description": "A weekly ranked watchlist of homegrown GCC beauty, personal care and wellness brands, built from public data.",
+  "forksCount": 0,
+  "fullName": "vedantm1049/gcc-brand-radar",
+  "isArchived": false,
+  "language": "HTML",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-10T06:29:09Z",
+  "url": "https://github.com/vedantm1049/gcc-brand-radar"
+ },
+ {
   "createdAt": "2026-07-19T10:15:26Z",
   "description": "Comprehensive strategic and financial analysis of Pepperfry covering its business model, omnichannel strategy, financial performance, SWOT analysis, competitive positioning, technology adoption, and long-term growth recommendations.",
   "forksCount": 0,
@@ -19421,17 +20297,6 @@
   "url": "https://github.com/vinaywork-droid/Meridian-Market-Entry"
  },
  {
-  "createdAt": "2025-09-19T17:23:32Z",
-  "description": "This workflow uses n8n to scrape news from RSS feeds, identify key industry themes, and export reports on their volume, tone, and trajectory.",
-  "forksCount": 0,
-  "fullName": "VipinMI2024/D2C-Industry-Trend-Miner",
-  "isArchived": false,
-  "language": "",
-  "stargazersCount": 0,
-  "updatedAt": "2025-12-01T15:38:53Z",
-  "url": "https://github.com/VipinMI2024/D2C-Industry-Trend-Miner"
- },
- {
   "createdAt": "2020-12-22T17:45:10Z",
   "description": "General Material Compactor: Product Development Course Project",
   "forksCount": 0,
@@ -19466,13 +20331,13 @@
  },
  {
   "createdAt": "2026-10-28T12:00:59Z",
-  "description": "Qloo Agentic Hackathon    2026.                                                               Cultural research workspace for campaigns: Qloo-grounded market discovery, synthetic audience studies, adaptation and comparison with traceable evidence.",
+  "description": "Cultural research workspace for campaigns: Qloo-grounded market discovery, synthetic audience studies, adaptation and comparison with traceable evidence. | Qloo Agentic Hackathon    2026.                                             ",
   "forksCount": 0,
   "fullName": "vishavmehra/NativeProof",
   "isArchived": false,
   "language": "Python",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-13T14:28:05Z",
+  "updatedAt": "2026-12-08T05:08:50Z",
   "url": "https://github.com/vishavmehra/NativeProof"
  },
  {
@@ -19544,7 +20409,7 @@
  {
   "createdAt": "2026-11-16T21:45:15Z",
   "description": "Brand research service: guided brief, claims store and multi-phase research runs",
-  "forksCount": 0,
+  "forksCount": 1,
   "fullName": "vybd-commerce/vybd-brand-builder",
   "isArchived": false,
   "language": "Python",
@@ -19617,6 +20482,18 @@
   "stargazersCount": 0,
   "updatedAt": "2026-12-05T13:44:34Z",
   "url": "https://github.com/Wandersport/micro-saas-opportunity-radar"
+ },
+ {
+  "createdAt": "2026-12-14T06:36:06Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "wanghaian/InfoGap-OS",
+  "isArchived": false,
+  "language": "Python",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-14T06:37:54Z",
+  "url": "https://github.com/wanghaian/InfoGap-OS",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-08-13T08:16:33Z",
@@ -19784,6 +20661,18 @@
   "stargazersCount": 0,
   "updatedAt": "2026-10-21T05:31:01Z",
   "url": "https://github.com/xinafoid/EddyResearchApp"
+ },
+ {
+  "createdAt": "2026-11-15T12:37:19Z",
+  "description": "(Description not in English; translation pending. See the repo.)",
+  "forksCount": 0,
+  "fullName": "xixiyiyiyi/capcut-fr-signal",
+  "isArchived": false,
+  "language": "HTML",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-09T10:20:28Z",
+  "url": "https://github.com/xixiyiyiyi/capcut-fr-signal",
+  "descriptionTranslated": true
  },
  {
   "createdAt": "2026-08-22T03:33:34Z",
@@ -19989,17 +20878,6 @@
   "url": "https://github.com/yu010101/reddit_goldmine_analyzer"
  },
  {
-  "createdAt": "2026-12-07T09:24:41Z",
-  "description": "Claude Code plugin for strict startup and product idea validation: 10 AI agents run design thinking, market research, a red team and an evidence audit, then give a go/no-go verdict and a plan for what real users must verify.",
-  "forksCount": 1,
-  "fullName": "yunusyavuz16/evaluate-anything",
-  "isArchived": false,
-  "language": "Python",
-  "stargazersCount": 0,
-  "updatedAt": "2026-12-07T09:28:50Z",
-  "url": "https://github.com/yunusyavuz16/evaluate-anything"
- },
- {
   "createdAt": "2026-08-20T10:31:17Z",
   "description": "Free GitHub-first AI agent demand intelligence: traceable open-source signals, patterns, and guided validation.",
   "forksCount": 0,
@@ -20057,6 +20935,17 @@
   "url": "https://github.com/Z786ZA/google-maps-scraper-"
  },
  {
+  "createdAt": "2026-12-12T19:18:30Z",
+  "description": "Ztockz - free keyless market research: screener over ~5,600 US issuers, ETFs, crypto, futures & forex. SEC XBRL statements, 62 JSON endpoints, React SPA. Live: https://ztockz.customin.biz.id",
+  "forksCount": 0,
+  "fullName": "zaaaxx11/ztockz",
+  "isArchived": false,
+  "language": "",
+  "stargazersCount": 0,
+  "updatedAt": "2026-12-12T19:21:09Z",
+  "url": "https://github.com/zaaaxx11/ztockz"
+ },
+ {
   "createdAt": "2026-12-03T07:06:50Z",
   "description": "A Codex skill for Chinese industry research reports with traceable sources, explicit estimates, and Markdown and PDF output.",
   "forksCount": 0,
@@ -20109,7 +20998,7 @@
   "isArchived": false,
   "language": "",
   "stargazersCount": 0,
-  "updatedAt": "2026-11-20T10:47:33Z",
+  "updatedAt": "2026-12-10T16:52:35Z",
   "url": "https://github.com/zengyu199009/opportunity-validation"
  },
  {
